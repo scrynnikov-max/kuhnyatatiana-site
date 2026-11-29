@@ -12,10 +12,10 @@
   <meta property="og:url" content="https://kuhnyatatiana.ru/">
   <meta property="og:image" content="https://kuhnyatatiana.ru/assets/cover-weeknight.webp">
   <link rel="preload" href="assets/heading.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=weeknight-menu">
+  <link rel="stylesheet" href="styles.css?v=recipe-sample">
   <script src="assets/sample-data.js" defer></script>
-  <script src="book.js" defer></script>
-  <script src="checkout.js" defer></script>
+  <script src="book.js?v=recipe-sample" defer></script>
+  <script src="checkout.js?v=recipe-sample" defer></script>
   <title>Кухня Татьяны · Пять ужинов из одной закупки</title>
 </head>
 <body>
@@ -134,10 +134,11 @@
           <figcaption>Рецепт №90 · стр. 105 книги</figcaption>
         </figure>
         <div class="pie-content">
-          <ul class="pie-details" aria-label="Порции и время">
+          <ul class="pie-details" aria-label="Порции, время и калорийность">
             <li>8 ломтиков</li>
             <li>25 мин активной работы</li>
             <li>175 °C · 45–55 мин в духовке</li>
+            <li>Около 155 ккал на ломтик</li>
           </ul>
           <h3>Продукты</h3>
           <ul class="pie-ingredients">
@@ -168,7 +169,7 @@
     <section class="wrap meals section" id="recipes" aria-labelledby="meals-title">
       <div class="section-head">
         <h2 id="meals-title">Ещё <em>три бесплатных рецепта</em></h2>
-        <p>Открой любой рецепт бесплатно. Внутри граммовки, пошаговое приготовление и КБЖУ.</p>
+        <p>Открой карточку с граммовками, шагами и КБЖУ или скачай все три рецепта одним PDF.</p>
       </div>
       <div class="meal-grid">
         <article class="meal">
@@ -202,31 +203,9 @@
           </a>
         </article>
       </div>
-    </section>
-
-    <section class="inside" id="inside" aria-labelledby="inside-title">
-      <div class="inside-inner wrap section">
-        <div class="inside-copy">
-          <p class="caption">Фрагмент книги</p>
-          <h2 id="inside-title">Полистай <em>настоящие страницы.</em></h2>
-          <p>На одной странице видно, что купить, сколько получится порций и что делать шаг за шагом.</p>
-          <div class="tabs" role="group" aria-label="Выбор рецепта">
-            <button type="button" data-pick="fondant" aria-pressed="true">Десерт</button>
-            <button type="button" data-pick="chicken" aria-pressed="false">Ужин</button>
-            <button type="button" data-pick="eggplant" aria-pressed="false">Закуска</button>
-          </div>
-          <p class="current-recipe" id="current-recipe" aria-live="polite">Шоколадный фондан с текучей начинкой из ганаша</p>
-          <div class="sample-actions">
-            <a class="button button-light" href="probnaya-glava.pdf" download="Kukhnya_Tatiany_3_recepta.pdf">Скачать все 3 рецепта</a>
-            <a class="underlink" href="assets/page-fondant.webp" id="read-recipe">Читать рецепт</a>
-          </div>
-          <p class="small-note">6 страниц PDF · без регистрации</p>
-        </div>
-        <div class="sample-visual" id="sample">
-          <a href="assets/page-fondant.webp" class="page-open" id="page-open" aria-label="Читать рецепт шоколадного фондана">
-            <img id="book-page" src="assets/page-fondant.webp" width="940" height="1323" alt="Страница книги с рецептом шоколадного фондана" loading="lazy">
-          </a>
-        </div>
+      <div class="sample-actions" id="inside">
+        <a class="button button-outline" href="probnaya-glava.pdf" download="Kukhnya_Tatiany_3_recepta.pdf">Скачать все 3 рецепта</a>
+        <p class="small-note">6 страниц PDF · без регистрации</p>
       </div>
     </section>
 
@@ -237,8 +216,9 @@
       </figure>
       <div class="author-copy">
         <h2 id="author-title">Рецепты <em>Татьяны Скрынниковой</em></h2>
-        <p>Татьяна Скрынникова — нутрициолог и автор книги. В её подходе есть место и обычным домашним ужинам, и выпечке к чаю.</p>
-        <p>В основных карточках указаны граммовки, порции и КБЖУ. Активное время стоит отдельно, чтобы можно было выбрать блюдо по тому, сколько у тебя времени у плиты.</p>
+        <p>Татьяна Скрынникова — нутрициолог и автор книги. В ней есть ужины из обычных продуктов и десерты к чаю.</p>
+        <p>В каждой карточке есть граммовки, порции и КБЖУ. Если вечер занят, выбирай рецепт по тому, сколько времени нужно провести у плиты.</p>
+        <a class="underlink" href="https://www.instagram.com/tatiana_recipe/">Новые рецепты в Instagram</a>
       </div>
     </section>
 
@@ -281,12 +261,13 @@
             <li>Общий список покупок и подсказки, как использовать открытые упаковки</li>
           </ul>
           <div class="price"><span>480 ₽</span><small>Вся книга с меню</small></div>
-          <p class="offer-status" id="checkout-unavailable">Проверяем доступность оплаты. Бесплатные рецепты можно открыть сразу.</p>
+          <p class="offer-status" id="checkout-unavailable" role="status">Загружаем форму оплаты…</p>
+          <p class="offer-status" id="checkout-load-error" role="status" hidden>Не удалось загрузить форму оплаты. Обнови страницу или <a class="underlink" href="mailto:safo.89@mail.ru">напиши в поддержку</a>.</p>
           <form id="checkout-form" class="checkout-form" hidden>
             <label for="receipt-email">Электронная почта для чека</label>
             <input id="receipt-email" name="email" type="email" autocomplete="email" maxlength="100" required>
             <button class="button button-primary" type="submit">Купить книгу за 480 ₽</button>
-            <p class="small-note">Оплата через ЮKassa. После подтверждения откроется скачивание PDF.</p>
+            <p class="small-note">Оплата через ЮKassa. После подтверждения вернись на сайт, чтобы скачать PDF.</p>
             <p class="checkout-error" id="checkout-error" role="alert" hidden></p>
           </form>
           <div class="offer-actions">
@@ -333,7 +314,7 @@
         <a href="https://disk.yandex.ru/i/qHkpM2NH3zodpg">Публичная оферта</a>
         <a href="https://tatiananutri.ru/privacy.pdf">Политика конфиденциальности</a>
         <a href="https://disk.yandex.ru/i/lu508php44lXtw">Согласие на обработку данных</a>
-        <a href="https://t.me/foodnutric_bot">Поддержка в Telegram</a>
+        <a href="mailto:safo.89@mail.ru">Поддержка по почте</a>
       </nav>
     </div>
     <div class="wrap seller-details">

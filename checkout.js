@@ -33,11 +33,13 @@ function initBookPurchase(form) {
   let attempt;
 
   bookPaymentRequest('book_ready').then(({ ok, payload }) => {
-    if (ok && payload.ready === true) {
-      document.getElementById('checkout-unavailable').hidden = true;
-      form.hidden = false;
-    }
-  }).catch(() => {});
+    form.hidden = !ok || payload.ready !== true;
+  }).catch(() => {
+    form.hidden = true;
+  }).finally(() => {
+    document.getElementById('checkout-unavailable').hidden = true;
+    document.getElementById('checkout-load-error').hidden = !form.hidden;
+  });
 
   form.addEventListener('submit', async event => {
     event.preventDefault();
