@@ -5,18 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#263a31">
-  <meta name="description" content="Кухня Татьяны в PDF. 100 домашних рецептов и 50 бонусных: 25 без глютена и 25 без лактозы. Три рецепта можно открыть бесплатно.">
-  <meta property="og:title" content="Кухня Татьяны · 100 домашних рецептов и 50 бонусных">
-  <meta property="og:description" content="100 домашних рецептов и две бонусные подборки по 25 рецептов. Граммовки, шаги и изображения блюд. Три рецепта доступны бесплатно.">
+  <meta name="description" content="100 домашних рецептов с КБЖУ и готовое меню на пять будних ужинов для двоих. Один список покупок на неделю.">
+  <meta property="og:title" content="Кухня Татьяны · Пять ужинов из одной закупки">
+  <meta property="og:description" content="100 домашних рецептов с КБЖУ. Внутри меню на пять будней для двоих и общий список покупок.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kuhnyatatiana.ru/">
-  <meta property="og:image" content="https://kuhnyatatiana.ru/assets/cover-bonus.webp">
+  <meta property="og:image" content="https://kuhnyatatiana.ru/assets/cover-weeknight.webp">
   <link rel="preload" href="assets/heading.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=recipe-pie">
+  <link rel="stylesheet" href="styles.css?v=weeknight-menu">
   <script src="assets/sample-data.js" defer></script>
   <script src="book.js" defer></script>
   <script src="checkout.js" defer></script>
-  <title>Кухня Татьяны · 100 домашних рецептов и 50 бонусных</title>
+  <title>Кухня Татьяны · Пять ужинов из одной закупки</title>
 </head>
 <body>
   <a class="skip" href="#main">К содержанию</a>
@@ -24,9 +24,9 @@
     <div class="wrap header-inner">
       <a class="mark" href="#top" aria-label="Кухня Татьяны, начало страницы">Кухня <i>Татьяны</i><span>.</span></a>
       <nav aria-label="Разделы сайта">
+        <a href="#contents">Меню на будни</a>
+        <a href="#bonus">Список покупок</a>
         <a href="#recipes">Бесплатные рецепты</a>
-        <a href="#bonus">50 бонусных</a>
-        <a href="#contents">Что внутри</a>
         <a href="#faq">Вопросы</a>
       </nav>
       <a class="button button-outline header-cta" href="#book">Книга · 480 ₽</a>
@@ -37,19 +37,19 @@
     <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="caption">Кулинарная книга в PDF</p>
-        <h1 id="hero-title">Что приготовить <em>сегодня?</em></h1>
-        <p class="hero-lead"><strong>100 домашних рецептов, когда надоело готовить одно и то же.</strong> И ещё 50 в подарок в том же PDF.</p>
+        <h1 id="hero-title">Пять ужинов <em>из одной закупки</em></h1>
+        <p class="hero-lead"><strong>100 домашних рецептов с КБЖУ.</strong> Внутри готовое меню на пять будней для двоих и один список покупок на всю неделю.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#book">Вся книга · 480 ₽</a>
           <a class="button button-outline" href="#recept-piroga">Рецепт пирога из Reels</a>
         </div>
-        <a class="hero-bonus-link" href="#bonus">25 без глютена и 25 без лактозы <span aria-hidden="true">↓</span></a>
+        <a class="hero-bonus-link" href="#contents">Посмотреть меню на неделю</a>
       </div>
       <figure class="hero-art">
         <div class="hero-photo">
           <img src="assets/chicken.webp" width="1360" height="1020" fetchpriority="high" alt="Курица с вялеными томатами и сливками">
         </div>
-        <img class="cover" src="assets/cover-bonus.webp" width="702" height="988" alt="Обложка книги «Кухня Татьяны. 100 домашних рецептов» с переходом к бонусу">
+        <img class="cover" src="assets/cover-weeknight.webp" width="702" height="988" alt="Обложка книги «Кухня Татьяны. 100 домашних рецептов» с переходом к меню на будни">
         <figcaption>Курица с вялеными томатами <span>·</span> 35 мин</figcaption>
       </figure>
     </section>
@@ -57,10 +57,70 @@
     <div class="wrap">
       <ul class="facts" aria-label="Что внутри книги">
         <li><strong>100</strong><span>рецептов<br> от завтраков до десертов</span></li>
-        <li><strong>25</strong><span>бонусных рецептов<br> без глютена</span></li>
-        <li><strong>25</strong><span>бонусных рецептов<br> без лактозы</span></li>
+        <li><strong>5</strong><span>будничных ужинов<br> по две порции</span></li>
+        <li><strong>1</strong><span>общий список<br> покупок на неделю</span></li>
       </ul>
     </div>
+
+    <section class="wrap section contents" id="contents" aria-labelledby="contents-title">
+      <div class="contents-copy">
+        <h2 id="contents-title">Меню <em>на пять будней</em></h2>
+        <p class="contents-lead">В каждой карточке граммовки на двоих и КБЖУ на одну порцию. Около 15 минут на подготовку и работу у плиты. Полное время указано рядом с блюдом.</p>
+        <ul class="dinner-list">
+          <li><span>Рыба в пергаменте с кабачком и томатами</span><span>30 мин</span></li>
+          <li><span>Лимонная курица с картофелем</span><span>55 мин</span></li>
+          <li><span>Курица с вялеными томатами и сливками</span><span>35 мин</span></li>
+          <li><span>Нут в томатном соусе со шпинатом</span><span>25 мин</span></li>
+          <li><span>Паста с тунцом, томатами и оливками</span><span>30 мин</span></li>
+        </ul>
+        <details class="chapter-details">
+          <summary>Посмотреть все 9 разделов</summary>
+          <dl>
+            <div><dt>Завтраки и бранчи</dt><dd>Шакшука с печёным перцем и фетой</dd></div>
+            <div><dt>Салаты и закуски</dt><dd>Хрустящие баклажаны с томатами</dd></div>
+            <div><dt>Супы</dt><dd>Тыквенный суп с имбирём и пряным нутом</dd></div>
+            <div><dt>Курица и индейка</dt><dd>Фрикадельки из индейки с кабачком</dd></div>
+            <div><dt>Мясные блюда</dt><dd>Говядина с грибами в сметанно-горчичном соусе</dd></div>
+            <div><dt>Рыба и морепродукты</dt><dd>Минтай под томатно-сырной корочкой</dd></div>
+            <div><dt>Овощи и бобовые</dt><dd>Хрустящая раздавленная брокколи</dd></div>
+            <div><dt>Паста, рис и крупы</dt><dd>Булгур с печёной тыквой и фетой</dd></div>
+            <div><dt>Десерты и сладкая выпечка</dt><dd>Шоколадный брауни с вишней</dd></div>
+          </dl>
+        </details>
+      </div>
+      <figure class="dinner-visual">
+        <a href="assets/week-menu.webp">
+          <img src="assets/week-menu.webp" width="756" height="1064" loading="lazy" alt="Страница книги с пятью ужинами из одной закупки">
+        </a>
+        <figcaption>Страница из полной книги</figcaption>
+      </figure>
+    </section>
+
+    <section class="bonus" id="bonus" aria-labelledby="bonus-title">
+      <div class="wrap section">
+        <div class="section-head">
+          <h2 id="bonus-title">Список покупок <em>на все пять ужинов</em></h2>
+          <p>Продукты сгруппированы по отделам. Количество уже рассчитано на две порции каждого блюда.</p>
+        </div>
+        <div class="shopping-preview">
+          <figure class="dinner-visual">
+            <a href="assets/week-shopping.webp">
+              <img src="assets/week-shopping.webp" width="756" height="1064" loading="lazy" alt="Чек-лист покупок на пять ужинов из книги «Кухня Татьяны»">
+            </a>
+            <figcaption>Общий список из книги · стр. 117</figcaption>
+          </figure>
+          <div class="shopping-copy">
+            <h3>Одна упаковка курицы на два ужина</h3>
+            <p>650 г филе бёдер делишь пополам. Во вторник запекаешь с картофелем, в среду готовишь в сливочном соусе.</p>
+            <h3>Сливки на два блюда</h3>
+            <p>В среду к курице нужно 120 мл сливок. В четверг оставшиеся 80 мл добавляешь к нуту и шпинату.</p>
+            <h3>Одна банка томатов на два соуса</h3>
+            <p>Из банки 400 г половина идёт к нуту в четверг, половина — в пасту с тунцом в пятницу.</p>
+            <a class="button button-primary bonus-cta" href="#book">Книга с меню · 480 ₽</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <section class="wrap section pie-feature" id="recept-piroga" aria-labelledby="pie-title">
       <header class="pie-heading">
@@ -170,74 +230,6 @@
       </div>
     </section>
 
-    <section class="wrap section contents" id="contents" aria-labelledby="contents-title">
-      <div class="contents-copy">
-        <h2 id="contents-title">Пять ужинов, <em>если вечер занят.</em></h2>
-        <p class="contents-lead">В книге есть готовая подборка на будни. На подготовку и работу у плиты у каждого блюда уйдёт около 15 минут. Полное время указано рядом.</p>
-        <ul class="dinner-list">
-          <li><span>Лимонная курица с картофелем на одном противне</span><span>55 мин</span></li>
-          <li><span>Паста с тунцом, томатами и оливками</span><span>30 мин</span></li>
-          <li><span>Рыба в пергаменте с кабачком и томатами</span><span>30 мин</span></li>
-          <li><span>Нут в томатном соусе со шпинатом</span><span>25 мин</span></li>
-          <li><span>Курица с вялеными томатами и сливками</span><span>35 мин</span></li>
-        </ul>
-        <details class="chapter-details">
-          <summary>Посмотреть все 9 разделов</summary>
-          <dl>
-            <div><dt>Завтраки и бранчи</dt><dd>Шакшука с печёным перцем и фетой</dd></div>
-            <div><dt>Салаты и закуски</dt><dd>Хрустящие баклажаны с томатами</dd></div>
-            <div><dt>Супы</dt><dd>Тыквенный суп с имбирём и пряным нутом</dd></div>
-            <div><dt>Курица и индейка</dt><dd>Фрикадельки из индейки с кабачком</dd></div>
-            <div><dt>Мясные блюда</dt><dd>Говядина с грибами в сметанно-горчичном соусе</dd></div>
-            <div><dt>Рыба и морепродукты</dt><dd>Минтай под томатно-сырной корочкой</dd></div>
-            <div><dt>Овощи и бобовые</dt><dd>Хрустящая раздавленная брокколи</dd></div>
-            <div><dt>Паста, рис и крупы</dt><dd>Булгур с печёной тыквой и фетой</dd></div>
-            <div><dt>Десерты и сладкая выпечка</dt><dd>Шоколадный брауни с вишней</dd></div>
-          </dl>
-        </details>
-      </div>
-      <figure class="dinner-visual">
-        <a href="assets/weeknight-page.webp">
-          <img src="assets/weeknight-page.webp" width="600" height="844" loading="lazy" alt="Страница книги с пятью ужинами на будни">
-        </a>
-        <figcaption>Страница из полной книги</figcaption>
-      </figure>
-    </section>
-
-    <section class="bonus" id="bonus" aria-labelledby="bonus-title">
-      <div class="wrap section">
-        <div class="section-head">
-          <h2 id="bonus-title">Ещё 50 рецептов <em>в подарок.</em></h2>
-          <p>Две отдельные подборки в книге. К бонусному разделу можно перейти прямо с обложки.</p>
-        </div>
-        <div class="bonus-grid">
-          <article class="bonus-card">
-            <img src="assets/bonus-burger.webp" alt="Креветочный бургер с лемонграссом и лаймовым огурцом" width="680" height="426" loading="lazy">
-            <div class="bonus-card-copy">
-              <h3>25 рецептов без глютена</h3>
-              <ul>
-                <li>Креветочные бургеры с лемонграссом и лаймовым огурцом</li>
-                <li>Домашние тальятелле из нутовой муки</li>
-                <li>Шоколадный рулет с малиной и фисташковым кремом</li>
-              </ul>
-            </div>
-          </article>
-          <article class="bonus-card">
-            <img src="assets/bonus-lime.webp" alt="Кусок лаймового пирога с манго и кешью на тёмном корже" width="680" height="426" loading="lazy">
-            <div class="bonus-card-copy">
-              <h3>25 рецептов без лактозы</h3>
-              <ul>
-                <li>Лаймовый пирог с манго и кешью без духовки</li>
-                <li>Пузырчатые лепёшки наан с чесноком и кинзой</li>
-                <li>Бибимбап с кунжутным шпинатом и соусом кочуджан</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-        <a class="button button-primary bonus-cta" href="#book">Книга с бонусом · 480 ₽</a>
-      </div>
-    </section>
-
     <section class="wrap section author" id="about" aria-labelledby="author-title">
       <figure class="host-figure">
         <img src="assets/host-portrait.webp" width="269" height="360" alt="Ведущая проекта «Кухня Татьяны» в домашней кухне" loading="lazy">
@@ -268,9 +260,9 @@
             <a class="underlink" href="#contents">Посмотреть ужины</a>
           </article>
           <article>
-            <h3>Нужно понять, на сколько человек хватит</h3>
-            <p>Посмотри число порций рядом со временем. Например, курица с вялеными томатами в основной книге рассчитана на троих.</p>
-            <a class="underlink" href="#recipes">Посмотреть карточки</a>
+            <h3>Готовишь на двоих</h3>
+            <p>Открой карточки меню на будни. В них уже указаны граммовки на две порции. Открой общий список прямо с обложки.</p>
+            <a class="underlink" href="#bonus">Посмотреть список покупок</a>
           </article>
         </div>
       </div>
@@ -278,17 +270,17 @@
 
     <section class="book-band" id="book" aria-labelledby="book-title">
       <div class="wrap book-band-inner">
-        <img class="offer-cover" src="assets/cover-bonus.webp" alt="Обложка электронной книги «Кухня Татьяны» с переходом к бонусным рецептам" width="702" height="988" loading="lazy">
+        <img class="offer-cover" src="assets/cover-weeknight.webp" alt="Обложка электронной книги «Кухня Татьяны» с переходом к меню на будни" width="702" height="988" loading="lazy">
         <div class="offer">
           <h2 id="book-title">Кухня <em>Татьяны.</em></h2>
           <p class="offer-author">Татьяна Скрынникова, нутрициолог</p>
-          <p><strong>100 домашних рецептов и 50 бонусных</strong> в одном PDF, который можно сохранить на телефоне.</p>
+          <p><strong>100 домашних рецептов с КБЖУ и готовое меню на пять будних ужинов из одной закупки.</strong> Один PDF, который можно сохранить на телефоне.</p>
           <ul class="offer-list">
-            <li>В основной части — фото, граммовки, время и КБЖУ</li>
-            <li>В бонусе — 25 рецептов без глютена и 25 без лактозы</li>
-            <li>В каждой бонусной карточке — изображение блюда, граммовки, порции, время и шаги</li>
+            <li>В основной части — изображения блюд, граммовки, время и КБЖУ</li>
+            <li>В меню — пять карточек на двоих с граммовками и КБЖУ</li>
+            <li>Общий список покупок и подсказки, как использовать открытые упаковки</li>
           </ul>
-          <div class="price"><span>480 ₽</span><small>Вся книга с бонусом</small></div>
+          <div class="price"><span>480 ₽</span><small>Вся книга с меню</small></div>
           <p class="offer-status" id="checkout-unavailable">Проверяем доступность оплаты. Бесплатные рецепты можно открыть сразу.</p>
           <form id="checkout-form" class="checkout-form" hidden>
             <label for="receipt-email">Электронная почта для чека</label>
@@ -308,16 +300,16 @@
       <h2 id="faq-title">Вопросы <em>о книге.</em></h2>
       <div class="faq-list">
         <details>
-          <summary>Входят ли 50 бонусных рецептов в цену?</summary>
-          <p>Да. После оплаты откроется один PDF с основной книгой и обеими подборками. Ссылка на бонус есть прямо на обложке.</p>
+          <summary>Что входит в 480 ₽?</summary>
+          <p>Один PDF со 100 домашними рецептами с КБЖУ, меню из пяти ужинов на двоих и общим списком покупок. Ссылка на меню есть прямо на обложке.</p>
         </details>
         <details>
-          <summary>Рецепты в бонусе одновременно без глютена и без лактозы?</summary>
-          <p>Это разные подборки по 25 блюд. В безглютеновых рецептах могут быть молочные продукты, а в безлактозных — пшеница. Состав указан в каждой карточке.</p>
+          <summary>Ужин готовится за 15 минут?</summary>
+          <p>Около 15 минут занимают подготовка продуктов и работа у плиты. Полное время пяти ужинов — от 25 до 55 минут без учёта размораживания и дополнительных гарниров.</p>
         </details>
         <details>
           <summary>Что я получу во фрагменте?</summary>
-          <p>Три полных рецепта из книги с фото, граммовками, шагами и КБЖУ. Фрагмент можно прочитать на странице или сохранить в PDF.</p>
+          <p>В PDF-фрагменте три полных рецепта с граммовками и шагами. Невидимый яблочный пирог из Reels можно открыть отдельно на этой же странице.</p>
         </details>
         <details>
           <summary>Подойдёт ли книга для телефона?</summary>
@@ -328,8 +320,8 @@
           <p>Большинство блюд готовится на сковороде, в кастрюле или духовке. Посуда и техника указаны в самом рецепте.</p>
         </details>
         <details>
-          <summary>Чем отличается активное время от общего?</summary>
-          <p>Активное время — подготовка и работа у плиты. Общее включает готовку в духовке и на плите. Охлаждение или маринование прибавь отдельно, если они вынесены за основное время.</p>
+          <summary>Где смотреть КБЖУ?</summary>
+          <p>Калорийность, белки, жиры и углеводы указаны на одну порцию в основных рецептах и в карточках меню на будни.</p>
         </details>
       </div>
     </section>
