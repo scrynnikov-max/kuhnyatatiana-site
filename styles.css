@@ -420,3 +420,38 @@ dialog::backdrop { background: #142219a8; }
 .checkout-error { color: var(--wine); font-weight: 700; }
 .delivery h1 { margin-block: .8rem 1.35rem; }
 .delivery .offer-actions { margin-block: 1.25rem; }
+
+.pie-feature { scroll-margin-top: 1.5rem; padding-bottom: clamp(2.2rem, 5vw, 4.5rem); }
+.pie-heading { max-width: 54rem; margin-bottom: clamp(1.45rem, 4vw, 2.8rem); }
+.pie-heading h2, .author h2 { margin-block: .55rem 1rem; }
+.pie-heading > p:last-child, .author-copy p { max-width: 37rem; color: var(--muted); }
+.pie-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(1.25rem, 5vw, 5rem); align-items: start; }
+.pie-visual img { width: 100%; height: auto; max-width: 30rem; border-radius: 3.5rem .4rem .4rem .4rem; }
+.pie-visual figcaption, .host-figure figcaption { margin-top: .55rem; color: var(--muted); font-size: .8rem; }
+.pie-details { display: flex; flex-wrap: wrap; gap: .35rem .6rem; margin: 0 0 1.28rem; padding: 0; list-style: none; }
+.pie-details li { padding: .28rem .63rem; border: 1px solid var(--line); border-radius: .24rem; font-size: .86rem; }
+.pie-content h3 { margin-bottom: .55rem; }
+.pie-ingredients { columns: 2; column-gap: 2rem; }
+.pie-ingredients, .pie-steps { margin: .5rem 0 1.35rem; padding-inline-start: 1.17rem; }
+.pie-ingredients li { break-inside: avoid; margin-block-end: .2rem; }
+.pie-steps li + li { margin-top: .48rem; }
+.pie-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .9rem 1.1rem; }
+.author { display: grid; grid-template-columns: minmax(0, .67fr) minmax(0, 1.33fr); gap: clamp(2rem, 8vw, 7rem); align-items: center; }
+.host-figure { max-width: 17.5rem; justify-self: center; }
+.host-figure img { width: 100%; height: auto; border-radius: 45% 45% .35rem .35rem; }
+.author-copy p + p { margin-top: .8rem; }
+.usage { border-block: 1px solid var(--line); }
+.usage .section { padding-block: clamp(2.7rem, 6vw, 4.8rem); }
+.usage-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.15rem, 2.5vw, 2.2rem); }
+.usage-grid article { border-top: 1px solid var(--line); padding-top: 1rem; }
+.usage-grid h3 { margin-bottom: .65rem; }
+.usage-grid p { margin-bottom: .75rem; color: var(--muted); }
+@media (max-width: 49rem) {
+  .pie-grid, .author { grid-template-columns: minmax(0, 1fr); }
+  .pie-visual img { max-width: 23rem; }
+  .host-figure { max-width: 12rem; justify-self: start; }
+  .usage-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 30rem) {
+  .pie-ingredients { columns: 1; }
+}

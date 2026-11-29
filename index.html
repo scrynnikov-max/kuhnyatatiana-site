@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://kuhnyatatiana.ru/">
   <meta property="og:image" content="https://kuhnyatatiana.ru/assets/cover-bonus.webp">
   <link rel="preload" href="assets/heading.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=100-plus-50">
+  <link rel="stylesheet" href="styles.css?v=recipe-pie">
   <script src="assets/sample-data.js" defer></script>
   <script src="book.js" defer></script>
   <script src="checkout.js" defer></script>
@@ -41,7 +41,7 @@
         <p class="hero-lead"><strong>100 домашних рецептов, когда надоело готовить одно и то же.</strong> И ещё 50 в подарок в том же PDF.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#book">Вся книга · 480 ₽</a>
-          <a class="button button-outline" href="#recipes">3 рецепта бесплатно</a>
+          <a class="button button-outline" href="#recept-piroga">Рецепт пирога из Reels</a>
         </div>
         <a class="hero-bonus-link" href="#bonus">25 без глютена и 25 без лактозы <span aria-hidden="true">↓</span></a>
       </div>
@@ -62,9 +62,52 @@
       </ul>
     </div>
 
+    <section class="wrap section pie-feature" id="recept-piroga" aria-labelledby="pie-title">
+      <header class="pie-heading">
+        <p class="caption">Рецепт из Reels</p>
+        <h2 id="pie-title">Невидимый <em>яблочный пирог</em></h2>
+        <p>Тонкие яблочные слои в нежном тесте. Возьми яблоки с плотной мякотью и полностью остуди пирог перед нарезкой.</p>
+      </header>
+      <div class="pie-grid">
+        <figure class="pie-visual">
+          <img src="assets/invisible-apple-pie.webp" width="295" height="290" alt="Ломтик яблочного пирога с тонкими слоями на тарелке" loading="lazy">
+          <figcaption>Рецепт №90 · стр. 105 книги</figcaption>
+        </figure>
+        <div class="pie-content">
+          <ul class="pie-details" aria-label="Порции и время">
+            <li>8 ломтиков</li>
+            <li>25 мин активной работы</li>
+            <li>175 °C · 45–55 мин в духовке</li>
+          </ul>
+          <h3>Продукты</h3>
+          <ul class="pie-ingredients">
+            <li>650 г очищенных яблок без сердцевин</li>
+            <li>2 яйца</li>
+            <li>65 г сахара</li>
+            <li>105 мл молока</li>
+            <li>25 г сливочного масла</li>
+            <li>75 г пшеничной муки</li>
+            <li>5 г разрыхлителя</li>
+            <li>5 мл ванильного экстракта</li>
+            <li>щепотка соли</li>
+          </ul>
+          <h3>Приготовление</h3>
+          <ol class="pie-steps">
+            <li>Разогрей духовку до 175 °C. Застели пергаментом форму около 20 × 10 см и глубиной от 6 см. Нарежь яблоки очень тонкими ломтиками.</li>
+            <li>Взбей яйца с сахаром венчиком. Влей молоко и растопленное тёплое масло. Вмешай муку, разрыхлитель, ваниль и соль.</li>
+            <li>Перемешай яблоки с тестом и уложи слоями. Выпекай 45–55 минут до плотного центра. Полностью остуди перед нарезкой.</li>
+          </ol>
+          <div class="pie-actions">
+            <a class="button button-outline" href="nevidimyy-yablochnyy-pirog.pdf" download>Скачать рецепт в PDF</a>
+            <a class="underlink" href="#book">Посмотреть книгу · 480 ₽</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="wrap meals section" id="recipes" aria-labelledby="meals-title">
       <div class="section-head">
-        <h2 id="meals-title">Шоколадный фондан <em>и ещё два рецепта.</em></h2>
+        <h2 id="meals-title">Ещё <em>три бесплатных рецепта</em></h2>
         <p>Открой любой рецепт бесплатно. Внутри граммовки, пошаговое приготовление и КБЖУ.</p>
       </div>
       <div class="meal-grid">
@@ -195,6 +238,44 @@
       </div>
     </section>
 
+    <section class="wrap section author" id="about" aria-labelledby="author-title">
+      <figure class="host-figure">
+        <img src="assets/host-portrait.webp" width="269" height="360" alt="Ведущая проекта «Кухня Татьяны» в домашней кухне" loading="lazy">
+        <figcaption>Образ ведущей проекта</figcaption>
+      </figure>
+      <div class="author-copy">
+        <h2 id="author-title">Рецепты <em>Татьяны Скрынниковой</em></h2>
+        <p>Татьяна Скрынникова — нутрициолог и автор книги. В её подходе есть место и обычным домашним ужинам, и выпечке к чаю.</p>
+        <p>В основных карточках указаны граммовки, порции и КБЖУ. Активное время стоит отдельно, чтобы можно было выбрать блюдо по тому, сколько у тебя времени у плиты.</p>
+      </div>
+    </section>
+
+    <section class="usage" aria-labelledby="usage-title">
+      <div class="wrap section">
+        <div class="section-head">
+          <h2 id="usage-title">Как пользоваться <em>книгой</em></h2>
+          <p>Примеры на каждый день</p>
+        </div>
+        <div class="usage-grid">
+          <article>
+            <h3>Хочется повторить пирог из ролика</h3>
+            <p>Открой карточку №90. Там сразу видно размер формы, сколько яблок нужно и как сделать тонкие слои.</p>
+            <a class="underlink" href="#recept-piroga">Открыть рецепт</a>
+          </article>
+          <article>
+            <h3>Вечером мало времени у плиты</h3>
+            <p>Открой страницу с пятью ужинами. На нут со шпинатом в книге заложено 25 минут всего, из них 15 — активная работа.</p>
+            <a class="underlink" href="#contents">Посмотреть ужины</a>
+          </article>
+          <article>
+            <h3>Нужно понять, на сколько человек хватит</h3>
+            <p>Посмотри число порций рядом со временем. Например, курица с вялеными томатами в основной книге рассчитана на троих.</p>
+            <a class="underlink" href="#recipes">Посмотреть карточки</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="book-band" id="book" aria-labelledby="book-title">
       <div class="wrap book-band-inner">
         <img class="offer-cover" src="assets/cover-bonus.webp" alt="Обложка электронной книги «Кухня Татьяны» с переходом к бонусным рецептам" width="702" height="988" loading="lazy">
@@ -208,7 +289,7 @@
             <li>В каждой бонусной карточке — изображение блюда, граммовки, порции, время и шаги</li>
           </ul>
           <div class="price"><span>480 ₽</span><small>Вся книга с бонусом</small></div>
-          <p class="offer-status" id="checkout-unavailable">Продажи ещё готовятся. Три рецепта уже доступны бесплатно.</p>
+          <p class="offer-status" id="checkout-unavailable">Проверяем доступность оплаты. Бесплатные рецепты можно открыть сразу.</p>
           <form id="checkout-form" class="checkout-form" hidden>
             <label for="receipt-email">Электронная почта для чека</label>
             <input id="receipt-email" name="email" type="email" autocomplete="email" maxlength="100" required>
