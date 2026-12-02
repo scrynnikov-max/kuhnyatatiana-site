@@ -177,9 +177,10 @@ nav a:hover, .underlink:hover { color: var(--wine); }
 .book-band-inner { display: grid; grid-template-columns: minmax(0, .91fr) minmax(0, 1.2fr); align-items: center; gap: clamp(1.65rem, 8vw, 8rem); padding-block: clamp(3rem, 6.5vw, 6rem); }
 .author-photo { width: min(100%, 27rem); aspect-ratio: 1; height: auto; object-fit: cover; object-position: center 25%; border-radius: 48% 48% .4rem .4rem; }
 .offer > p:not(.small-note) { max-width: 31rem; color: var(--muted); font-size: 1.1rem; }
-.price { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem 1rem; margin: 1.45rem 0 1.2rem; }
-.price span { color: var(--wine); font: 2.9rem/1 var(--serif); letter-spacing: -.04em; }
-.price small { color: var(--muted); font-size: .91rem; }
+.price { display: flex; align-items: baseline; flex-wrap: wrap; gap: .4rem .9rem; margin: 1.45rem 0 1.2rem; }
+.price > span { color: var(--wine); font: 2.9rem/1 var(--serif); letter-spacing: -.04em; }
+.price-before { color: var(--muted); font-size: 1.05rem; text-decoration-thickness: 1px; white-space: nowrap; }
+.price small { flex-basis: 100%; color: var(--muted); font-size: .91rem; }
 .offer .small-note { margin-top: .68rem; }
 .faq { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.2fr); gap: 2rem; }
 .faq-list { border-top: 1px solid var(--line); }
