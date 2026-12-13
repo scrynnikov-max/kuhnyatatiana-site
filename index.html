@@ -10,7 +10,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kuhnyatatiana.ru/">
   <meta property="og:image" content="https://kuhnyatatiana.ru/assets/cover.webp">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=price-pair">
   <script defer src="analytics.js"></script>
   <script defer src="catalog.js"></script>
   <script defer src="checkout.js"></script>
@@ -186,14 +186,17 @@
         <li>Пять ужинов на двоих и один список покупок</li>
         <li>Два дополнительных рецепта из Reels</li>
       </ul>
-      <p class="price">480 ₽ <small>Один PDF · разовая оплата</small></p>
+      <p class="price">
+        <span class="price-pair">480 ₽ <s class="old-price"><span class="sr-only">Старая цена </span>890 ₽</s></span>
+        <small>Один PDF · разовая оплата</small>
+      </p>
       <p>После оплаты в ЮKassa вернись на сайт. Когда платёж подтвердится, появится кнопка «Скачать книгу в PDF».</p>
           <p class="offer-status" id="checkout-unavailable" role="status">Загружаем форму оплаты…</p>
           <noscript>Включи JavaScript для оплаты и просмотра подборок.</noscript><p class="offer-status" id="checkout-load-error" role="status" hidden>Форма оплаты пока недоступна. Обнови страницу или <a class="underlink" href="mailto:safo.89@mail.ru">напиши в поддержку</a>.</p>
           <form id="checkout-form" class="checkout-form" hidden>
             <label for="receipt-email">Электронная почта для чека</label>
             <input id="receipt-email" name="email" type="email" autocomplete="email" maxlength="100" required>
-            <button class="button button-primary" type="submit">Купить книгу за 480 ₽</button>
+            <button class="button button-primary" type="submit">Купить книгу за 480 ₽ <s class="old-price" aria-hidden="true">890 ₽</s></button>
             <p class="small-note">Электронная почта нужна для чека. Книгу скачай на странице заказа.</p>
             <p class="checkout-error" id="checkout-error" role="alert" hidden></p>
           </form>
