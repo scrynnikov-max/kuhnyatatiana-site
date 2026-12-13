@@ -61,6 +61,13 @@ function initBookPurchase(form) {
       } catch {
         // The checkout can recover the order from its signed return URL.
       }
+      // Даём счётчику до 180 мс. При сбое всё равно открываем оплату.
+      try {
+        await Promise.race([
+          window.ktFunnel?.payment('begin_checkout', payload.order),
+          new Promise(resolve => setTimeout(resolve, 180))
+        ]);
+      } catch {}
       window.location.assign(redirect);
     } catch (e) {
       error.textContent = e.name === 'TimeoutError' || e instanceof TypeError
@@ -76,7 +83,22 @@ function initBookDelivery(results) {
   const status = results.querySelector('[role="status"]');
   const download = document.getElementById('download-book');
   const retry = document.getElementById('check-book-payment');
-  const order = new URLSearchParams(location.search).get('order');
+  let order = new URLSearchParams(location.search).get('order');
+  // Своя запись истории на заказ. При перезагрузке берём ключ только из этой вкладки.
+  // Если сохранить ключ не удалось, исходный URL работает без стороннего счётчика.
+  try {
+    if (order) {
+      const ref = crypto.randomUUID();
+      const slot = 'kt:return:' + ref;
+      sessionStorage.setItem(slot, order);
+      if (sessionStorage.getItem(slot) === order) {
+        history.replaceState({ktReturn:ref}, '', location.pathname);
+      }
+    } else if (!location.search && history.state?.ktReturn) {
+      order = sessionStorage.getItem('kt:return:' + history.state.ktReturn);
+    }
+    if (order && !location.search && !location.hash) window.ktFunnel?.start();
+  } catch {}
   let payment;
   try {
     if (order) payment = localStorage.getItem('book-payment:' + order);
@@ -101,6 +123,8 @@ function initBookDelivery(results) {
     try {
       const { ok, payload } = await bookPaymentRequest('book_check', { order, payment });
       if (ok && payload.status === 'succeeded') {
+        // book_check is the only confirmation. A broken file link still counts as a paid order.
+        try { void window.ktFunnel?.payment('purchase', order)?.catch?.(()=>{}); } catch {}
         const url = bookPaymentUrl(payload.download, ['disk.yandex.ru', 'disk.yandex.com']);
         if (!url) throw new Error('Invalid download');
         status.textContent = 'Оплата подтверждена. Твоя книга готова к скачиванию.';
@@ -133,6 +157,13 @@ function initBookDelivery(results) {
 }
 
 const bookPurchase = document.getElementById('checkout-form');
-if (bookPurchase) initBookPurchase(bookPurchase);
+if (bookPurchase) {
+  if (location.protocol==='https:' && ['kuhnyatatiana.ru','www.kuhnyatatiana.ru'].includes(location.hostname)) {
+    initBookPurchase(bookPurchase);
+  } else {
+    document.getElementById('checkout-unavailable').textContent = 'Предпросмотр. Оплата отключена.';
+  }
+}
 const bookDelivery = document.getElementById('book-delivery');
-if (bookDelivery) initBookDelivery(bookDelivery);
+if (bookDelivery && location.protocol==='https:' && ['kuhnyatatiana.ru','www.kuhnyatatiana.ru'].includes(location.hostname)) initBookDelivery(bookDelivery);
+

@@ -3,143 +3,135 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#263a31">
-  <meta name="description" content="100 домашних рецептов с КБЖУ и готовое меню на пять будних ужинов для двоих. Один список покупок на неделю.">
-  <meta property="og:title" content="Кухня Татьяны · Пять ужинов из одной закупки">
-  <meta property="og:description" content="100 домашних рецептов с КБЖУ. Внутри меню на пять будней для двоих и общий список покупок.">
+  <meta name="theme-color" content="#faf6ed">
+  <meta name="description" content="100 домашних рецептов от нутрициолога Татьяны Скрынниковой с КБЖУ на порцию">
+  <meta property="og:title" content="Кухня Татьяны · Что приготовить сегодня?">
+  <meta property="og:description" content="100 домашних рецептов с КБЖУ. Выбери блюдо по времени и белку или открой меню на пять будней.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kuhnyatatiana.ru/">
-  <meta property="og:image" content="https://kuhnyatatiana.ru/assets/cover-weeknight.webp">
-  <link rel="preload" href="assets/heading.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=book-discount">
-  <script src="assets/sample-data.js" defer></script>
-  <script src="book.js?v=recipe-sample" defer></script>
-  <script src="checkout.js?v=recipe-sample" defer></script>
-  <title>Кухня Татьяны · Пять ужинов из одной закупки</title>
+  <meta property="og:image" content="https://kuhnyatatiana.ru/assets/cover.webp">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="analytics.js"></script>
+  <script defer src="catalog.js"></script>
+  <script defer src="checkout.js"></script>
+  <title>Кухня Татьяны · 100 домашних рецептов с КБЖУ</title>
 </head>
 <body>
-  <a class="skip" href="#main">К содержанию</a>
-  <header class="header" id="top">
-    <div class="wrap header-inner">
-      <a class="mark" href="#top" aria-label="Кухня Татьяны, начало страницы">Кухня <i>Татьяны</i><span>.</span></a>
-      <nav aria-label="Разделы сайта">
-        <a href="#contents">Меню на будни</a>
-        <a href="#bonus">Список покупок</a>
-        <a href="#recipes">Бесплатные рецепты</a>
-        <a href="#faq">Вопросы</a>
-      </nav>
-      <a class="button button-outline header-cta" href="#book">Купить книгу</a>
+<a class="skip" href="#main">К содержанию</a>
+<header class="header" id="top">
+  <div class="wrap header-inner">
+    <a class="mark" href="#top">Кухня <i>Татьяны</i><span>.</span></a>
+    <nav aria-label="По книге">
+      <a href="#inside">Что внутри</a><a href="#contents">Меню на будни</a>
+      <a href="#reels">Из Reels</a><a href="#faq">Вопросы</a>
+    </nav>
+    <a class="button button-outline" data-place="header" href="#book">Купить книгу</a>
+  </div>
+</header>
+<main id="main">
+<section class="wrap hero" aria-labelledby="headline">
+  <div class="hero-copy">
+    <p class="caption">Книга рецептов в PDF</p>
+    <h1 id="headline">Что приготовить <em>сегодня?</em></h1>
+    <p class="lead"><strong>100 домашних рецептов от нутрициолога Татьяны Скрынниковой с КБЖУ на порцию.</strong> Выбирай по времени или количеству белка.</p>
+    <div class="actions">
+      <a class="button button-primary" href="#inside">Заглянуть в книгу</a>
+      <a class="button button-outline" data-place="hero" href="#book">Купить книгу</a>
     </div>
-  </header>
-
-  <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="caption">Кулинарная книга в PDF</p>
-        <h1 id="hero-title">Пять ужинов <em>из одной закупки</em></h1>
-        <p class="hero-lead"><strong>100 домашних рецептов с КБЖУ.</strong> Внутри готовое меню на пять будней для двоих и один список покупок на всю неделю.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#book">Купить всю книгу</a>
-          <a class="button button-outline" href="#recept-piroga">Рецепт пирога из Reels</a>
-        </div>
-        <a class="hero-bonus-link" href="#contents">Посмотреть меню на неделю</a>
-      </div>
-      <figure class="hero-art">
-        <div class="hero-photo">
-          <img src="assets/chicken.webp" width="1360" height="1020" fetchpriority="high" alt="Курица с вялеными томатами и сливками">
-        </div>
-        <img class="cover" src="assets/cover-weeknight.webp" width="702" height="988" alt="Обложка книги «Кухня Татьяны. 100 домашних рецептов» с переходом к меню на будни">
-        <figcaption>Курица с вялеными томатами <span>·</span> 35 мин</figcaption>
-      </figure>
-    </section>
-
-    <div class="wrap">
-      <ul class="facts" aria-label="Что внутри книги">
-        <li><strong>100</strong><span>рецептов<br> от завтраков до десертов</span></li>
-        <li><strong>5</strong><span>будничных ужинов<br> по две порции</span></li>
-        <li><strong>1</strong><span>общий список<br> покупок на неделю</span></li>
-      </ul>
+    <a class="underlink samplelink" href="#recept-piroga">Открыть рецепт яблочного пирога</a>
+  </div>
+  <figure class="hero-photo">
+    <img class="portrait" src="assets/tatiana.webp" width="941" height="1672" alt="Татьяна Скрынникова поливает курицу по-тоскански сливочным соусом с вялеными томатами" fetchpriority="high">
+    <img class="cover" src="assets/cover.webp" width="783" height="1102" alt="Обложка электронной книги «Кухня Татьяны»">
+    <figcaption>Татьяна Скрынникова</figcaption>
+  </figure>
+</section>
+<section class="wrap choose" id="inside" aria-label="Быстрый выбор">
+  <div class="minihead"><p class="caption">Быстрый выбор</p><p>Нажми на число, чтобы открыть подборку</p></div>
+  <div class="stats">
+    <button class="stat" type="button" data-group="0" aria-label="40 рецептов до 15 минут активной работы" aria-haspopup="dialog"><b>40</b><span>до 15 минут<br> активной работы</span><i aria-hidden="true">↗</i></button>
+    <button class="stat" type="button" data-group="1" aria-label="33 блюда от 30 г белка на порцию" aria-haspopup="dialog"><b>33</b><span>от 30 г белка<br> на порцию</span><i aria-hidden="true">↗</i></button>
+    <button class="stat" type="button" data-group="2" aria-label="10 рецептов по обоим условиям" aria-haspopup="dialog"><b>10</b><span>подходят по обоим<br> условиям</span><i aria-hidden="true">↗</i></button>
+  </div>
+  <p class="note">Время на подготовку и работу у плиты указано отдельно от общего. Десять рецептов входят сразу в обе подборки.</p>
+</section>
+<section class="wrap section previews" id="recipes">
+  <div class="section-head">
+    <h2>Что есть <em>в книге</em></h2>
+    <p>От завтраков до десертов. В каждой карточке есть фото, продукты в граммах, шаги приготовления и КБЖУ.</p>
+  </div>
+  <div class="examples">
+    <article>
+      <img src="assets/r10.webp" width="295" height="290" alt="Голландский блин Dutch Baby с яблоками и корицей" loading="lazy">
+      <div class="folio"><span>№ 10</span> <span>15 г белка</span></div>
+      <h3>Голландский блин Dutch Baby с яблоками и корицей</h3>
+      <p>Активно 15 мин · всего 35–40 мин</p>
+    </article>
+    <article>
+      <img src="assets/r44.webp" width="295" height="290" alt="Курица по-тоскански в сливочном соусе с вялеными томатами" loading="lazy">
+      <div class="folio"><span>№ 44</span> <span>45 г белка</span></div>
+      <h3>Курица по-тоскански в сливочном соусе с вялеными томатами</h3>
+      <p>Активно 15 мин · всего 35 мин</p>
+    </article>
+    <article>
+      <img src="assets/r92.webp" width="295" height="290" alt="Лимонный поссет — сливочный десерт без выпечки" loading="lazy">
+      <div class="folio"><span>№ 92</span> <span>3 г белка</span></div>
+      <h3>Лимонный поссет — сливочный десерт без выпечки</h3>
+      <p>Активно 15 мин · всего 25 мин + 4 ч охлаждения</p>
+    </article>
+  </div>
+  <div class="actions">
+    <button type="button" class="button button-outline" data-group="3" aria-haspopup="dialog">Все 100 названий</button>
+    <a href="#book" data-place="catalog" class="underlink">Купить книгу</a>
+  </div>
+</section>
+<section class="week" id="contents">
+  <div class="wrap section split">
+    <div>
+      <p class="caption">Меню на двоих</p>
+      <h2>Пять ужинов <em>из одной закупки</em></h2>
+      <p>Возьми в магазин один список. Потом открывай нужный день в книге. Для каждого ужина я пересчитала продукты на двоих.</p>
+      <ol class="days">
+        <li><b>Пн</b><span>Рыба в пергаменте с кабачком и томатами</span><small>30 мин</small></li>
+        <li><b>Вт</b><span>Лимонная курица с картофелем</span><small>55 мин</small></li>
+        <li><b>Ср</b><span>Курица по-тоскански с вялеными томатами</span><small>35 мин</small></li>
+        <li><b>Чт</b><span>Нут в томатном соусе со шпинатом</span><small>25 мин</small></li>
+        <li><b>Пт</b><span>Паста с тунцом, томатами и оливками</span><small>30 мин</small></li>
+      </ol>
+      <p class="note">Здесь указано полное время. Активной работы около 15 минут на ужин. Размораживание и дополнительные гарниры считай отдельно.</p>
     </div>
-
-    <section class="wrap section contents" id="contents" aria-labelledby="contents-title">
-      <div class="contents-copy">
-        <h2 id="contents-title">Меню <em>на пять будней</em></h2>
-        <p class="contents-lead">В каждой карточке граммовки на двоих и КБЖУ на одну порцию. Около 15 минут на подготовку и работу у плиты. Полное время указано рядом с блюдом.</p>
-        <ul class="dinner-list">
-          <li><span>Рыба в пергаменте с кабачком и томатами</span><span>30 мин</span></li>
-          <li><span>Лимонная курица с картофелем</span><span>55 мин</span></li>
-          <li><span>Курица с вялеными томатами и сливками</span><span>35 мин</span></li>
-          <li><span>Нут в томатном соусе со шпинатом</span><span>25 мин</span></li>
-          <li><span>Паста с тунцом, томатами и оливками</span><span>30 мин</span></li>
-        </ul>
-        <details class="chapter-details">
-          <summary>Посмотреть все 9 разделов</summary>
-          <dl>
-            <div><dt>Завтраки и бранчи</dt><dd>Шакшука с печёным перцем и фетой</dd></div>
-            <div><dt>Салаты и закуски</dt><dd>Хрустящие баклажаны с томатами</dd></div>
-            <div><dt>Супы</dt><dd>Тыквенный суп с имбирём и пряным нутом</dd></div>
-            <div><dt>Курица и индейка</dt><dd>Фрикадельки из индейки с кабачком</dd></div>
-            <div><dt>Мясные блюда</dt><dd>Говядина с грибами в сметанно-горчичном соусе</dd></div>
-            <div><dt>Рыба и морепродукты</dt><dd>Минтай под томатно-сырной корочкой</dd></div>
-            <div><dt>Овощи и бобовые</dt><dd>Хрустящая раздавленная брокколи</dd></div>
-            <div><dt>Паста, рис и крупы</dt><dd>Булгур с печёной тыквой и фетой</dd></div>
-            <div><dt>Десерты и сладкая выпечка</dt><dd>Шоколадный брауни с вишней</dd></div>
-          </dl>
-        </details>
-      </div>
-      <figure class="dinner-visual">
-        <a href="assets/week-menu.webp">
-          <img src="assets/week-menu.webp" width="756" height="1064" loading="lazy" alt="Страница книги с пятью ужинами из одной закупки">
-        </a>
-        <figcaption>Страница из полной книги</figcaption>
-      </figure>
-    </section>
-
-    <section class="bonus" id="bonus" aria-labelledby="bonus-title">
-      <div class="wrap section">
-        <div class="section-head">
-          <h2 id="bonus-title">Список покупок <em>на все пять ужинов</em></h2>
-          <p>Продукты сгруппированы по отделам. Количество уже рассчитано на две порции каждого блюда.</p>
-        </div>
-        <div class="shopping-preview">
-          <figure class="dinner-visual">
-            <a href="assets/week-shopping.webp">
-              <img src="assets/week-shopping.webp" width="756" height="1064" loading="lazy" alt="Чек-лист покупок на пять ужинов из книги «Кухня Татьяны»">
-            </a>
-            <figcaption>Общий список из книги · стр. 117</figcaption>
-          </figure>
-          <div class="shopping-copy">
-            <h3>Одна упаковка курицы на два ужина</h3>
-            <p>650 г филе бёдер делишь пополам. Во вторник запекаешь с картофелем, в среду готовишь в сливочном соусе.</p>
-            <h3>Сливки на два блюда</h3>
-            <p>В среду к курице нужно 120 мл сливок. В четверг оставшиеся 80 мл добавляешь к нуту и шпинату.</p>
-            <h3>Одна банка томатов на два соуса</h3>
-            <p>Из банки 400 г половина идёт к нуту в четверг, половина — в пасту с тунцом в пятницу.</p>
-            <a class="button button-primary bonus-cta" href="#book">Купить книгу</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="wrap section pie-feature" id="recept-piroga" aria-labelledby="pie-title">
-      <header class="pie-heading">
-        <p class="caption">Рецепт из Reels</p>
-        <h2 id="pie-title">Невидимый <em>яблочный пирог</em></h2>
-        <p>Тонкие яблочные слои в нежном тесте. Возьми яблоки с плотной мякотью и полностью остуди пирог перед нарезкой.</p>
-      </header>
-      <div class="pie-grid">
-        <figure class="pie-visual">
-          <img src="assets/invisible-apple-pie.webp" width="295" height="290" alt="Ломтик яблочного пирога с тонкими слоями на тарелке" loading="lazy">
-          <figcaption>Рецепт №90 · стр. 105 книги</figcaption>
-        </figure>
-        <div class="pie-content">
-          <ul class="pie-details" aria-label="Порции, время и калорийность">
-            <li>8 ломтиков</li>
-            <li>25 мин активной работы</li>
-            <li>175 °C · 45–55 мин в духовке</li>
-            <li>Около 155 ккал на ломтик</li>
-          </ul>
+    <figure id="bonus" class="menu-photo">
+      <img class="food" src="assets/r44.webp" width="295" height="290" alt="Курица с вялеными томатами в сливочном соусе" loading="lazy">
+      <figcaption><em>Одна пачка сливок на два ужина.</em> В среду добавь 120 мл к курице, в четверг оставшиеся 80 мл к нуту со шпинатом.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="wrap section reels" id="reels">
+  <div class="section-head">
+    <h2>Хиты <em>из Reels</em></h2>
+    <p>Зефир и ньокки идут в дополнение к сотне рецептов. А пирог из основного раздела можно приготовить прямо сейчас.</p>
+  </div>
+  <div class="pair">
+    <article><img src="assets/zephyr.webp" alt="Пористые кубики яблочного зефира" width="900" height="490" loading="lazy">
+      <p class="caption">Дополнение 01 · стр. 130</p>
+      <h3>Яблочный зефир без добавленного сахара</h3>
+      <p>Сколько воды оставить для желатина и как по следам от венчиков понять, что пора перекладывать массу в форму.</p>
+    </article>
+    <article><img src="assets/gnocchi.webp" alt="Зелёные ньокки и сливочный соус" width="900" height="490" loading="lazy">
+      <p class="caption">Дополнение 02 · стр. 131</p>
+      <h3>Зелёные чечевичные ньокки с горгонзолой</h3>
+      <p>Как проверить тесто на одной подушечке. На порцию без соуса приходится около 20,5 г белка, с соусом — 26,5 г.</p>
+    </article>
+  </div>
+  <article class="pie" id="recept-piroga">
+    <div class="pie-heading">
+      <p class="caption">Рецепт № 90 · целиком</p>
+      <h2>Невидимый <em>яблочный пирог</em></h2>
+      <img src="assets/r90.webp" width="295" height="290" alt="Тонкие яблочные слои на срезе пирога" loading="lazy">
+    </div>
+    <div class="pie-content">
+      <p class="caption">8 ломтиков · 25 минут работы</p>
+      <p>Всего около 75 минут плюс охлаждение. На ломтик примерно 155 ккал, 3 г белка, 4 г жиров и 25 г углеводов.</p>
           <h3>Продукты</h3>
           <ul class="pie-ingredients">
             <li>650 г очищенных яблок без сердцевин</li>
@@ -158,159 +150,70 @@
             <li>Взбей яйца с сахаром венчиком. Влей молоко и растопленное тёплое масло. Вмешай муку, разрыхлитель, ваниль и соль.</li>
             <li>Перемешай яблоки с тестом и уложи слоями. Выпекай 45–55 минут до плотного центра. Полностью остуди перед нарезкой.</li>
           </ol>
-          <div class="pie-actions">
-            <a class="button button-outline" href="nevidimyy-yablochnyy-pirog.pdf" download>Скачать рецепт в PDF</a>
-            <a class="underlink" href="#book">Купить всю книгу</a>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <section class="wrap meals section" id="recipes" aria-labelledby="meals-title">
-      <div class="section-head">
-        <h2 id="meals-title">Ещё <em>три бесплатных рецепта</em></h2>
-        <p>Открой карточку с граммовками, шагами и КБЖУ или скачай все три рецепта одним PDF.</p>
+      <p class="tip">У яблок с плотной мякотью слои на срезе видны особенно хорошо.</p>
+      <div class="actions">
+        <a class="button button-outline" href="apple-pie.pdf" download="Tatiana_Apple_Pie.pdf">Скачать рецепт в PDF</a>
+        <a class="underlink" data-place="pie" href="#book">Купить книгу</a>
       </div>
-      <div class="meal-grid">
-        <article class="meal">
-          <a href="assets/page-fondant.webp" data-read="fondant" aria-label="Открыть рецепт шоколадного фондана">
-            <img src="assets/dish-fondant.webp" alt="Из разрезанного фондана вытекает шоколадная начинка" width="502" height="502" loading="lazy">
-            <div class="meal-body">
-              <div class="meal-meta"><span>Десерт</span><span>30 мин работы</span></div>
-              <h3>Шоколадный фондан с жидкой серединкой</h3>
-              <p>Разрежь, и из середины потечёт тёплый шоколад. Начинку заморозь заранее.</p>
-            </div>
-          </a>
-        </article>
-        <article class="meal">
-          <a href="assets/page-chicken.webp" data-read="chicken" aria-label="Открыть рецепт курицы с вялеными томатами и сливками">
-            <img src="assets/dish-chicken.webp" alt="Куриное филе в сливочном соусе с томатами" width="502" height="502" loading="lazy">
-            <div class="meal-body">
-              <div class="meal-meta"><span>На ужин</span><span>35 мин</span></div>
-              <h3>Курица с вялеными томатами и сливками</h3>
-              <p>На одной сковороде, в сливочном соусе с чесноком и базиликом.</p>
-            </div>
-          </a>
-        </article>
-        <article class="meal">
-          <a href="assets/page-eggplant.webp" data-read="eggplant" aria-label="Открыть рецепт хрустящих баклажанов с томатами">
-            <img src="assets/dish-eggplant.webp" alt="Подрумяненные баклажаны со свежими томатами, зеленью и йогуртовым соусом" width="502" height="502" loading="lazy">
-            <div class="meal-body">
-              <div class="meal-meta"><span>Закуска</span><span>35 мин</span></div>
-              <h3>Хрустящие баклажаны с томатами</h3>
-              <p>Румяная корочка из духовки, сочные томаты и чесночный йогурт.</p>
-            </div>
-          </a>
-        </article>
-      </div>
-      <div class="sample-actions" id="inside">
-        <a class="button button-outline" href="probnaya-glava.pdf" download="Kukhnya_Tatiany_3_recepta.pdf">Скачать все 3 рецепта</a>
-        <p class="small-note">6 страниц PDF · без регистрации</p>
-      </div>
-    </section>
-
-    <section class="wrap section author" id="about" aria-labelledby="author-title">
-      <figure class="host-figure">
-        <img src="assets/host-portrait.webp" width="269" height="360" alt="Ведущая проекта «Кухня Татьяны» в домашней кухне" loading="lazy">
-        <figcaption>Образ ведущей проекта</figcaption>
-      </figure>
-      <div class="author-copy">
-        <h2 id="author-title">Рецепты <em>Татьяны Скрынниковой</em></h2>
-        <p>Татьяна Скрынникова — нутрициолог и автор книги. В ней есть ужины из обычных продуктов и десерты к чаю.</p>
-        <p>В каждой карточке есть граммовки, порции и КБЖУ. Если вечер занят, выбирай рецепт по тому, сколько времени нужно провести у плиты.</p>
-        <a class="underlink" href="https://www.instagram.com/tatiana_recipe/">Новые рецепты в Instagram</a>
-      </div>
-    </section>
-
-    <section class="usage" aria-labelledby="usage-title">
-      <div class="wrap section">
-        <div class="section-head">
-          <h2 id="usage-title">Как пользоваться <em>книгой</em></h2>
-          <p>Примеры на каждый день</p>
-        </div>
-        <div class="usage-grid">
-          <article>
-            <h3>Хочется повторить пирог из ролика</h3>
-            <p>Открой карточку №90. Там сразу видно размер формы, сколько яблок нужно и как сделать тонкие слои.</p>
-            <a class="underlink" href="#recept-piroga">Открыть рецепт</a>
-          </article>
-          <article>
-            <h3>Вечером мало времени у плиты</h3>
-            <p>Открой страницу с пятью ужинами. На нут со шпинатом в книге заложено 25 минут всего, из них 15 — активная работа.</p>
-            <a class="underlink" href="#contents">Посмотреть ужины</a>
-          </article>
-          <article>
-            <h3>Готовишь на двоих</h3>
-            <p>Открой карточки меню на будни. В них уже указаны граммовки на две порции. Открой общий список прямо с обложки.</p>
-            <a class="underlink" href="#bonus">Посмотреть список покупок</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="book-band" id="book" aria-labelledby="book-title">
-      <div class="wrap book-band-inner">
-        <img class="offer-cover" src="assets/cover-weeknight.webp" alt="Обложка электронной книги «Кухня Татьяны» с переходом к меню на будни" width="702" height="988" loading="lazy">
-        <div class="offer">
-          <h2 id="book-title">Кухня <em>Татьяны.</em></h2>
-          <p class="offer-author">Татьяна Скрынникова, нутрициолог</p>
-          <p><strong>100 домашних рецептов с КБЖУ и готовое меню на пять будних ужинов из одной закупки.</strong> Один PDF, который можно сохранить на телефоне.</p>
-          <ul class="offer-list">
-            <li>В основной части — изображения блюд, граммовки, время и КБЖУ</li>
-            <li>В меню — пять карточек на двоих с граммовками и КБЖУ</li>
-            <li>Общий список покупок и подсказки, как использовать открытые упаковки</li>
-          </ul>
-          <div class="price">
-            <span>480 ₽</span>
-            <del class="price-before" title="Цена до скидки">1 490 ₽</del>
-            <small>Цена со скидкой · Вся книга с меню</small>
-          </div>
+    </div>
+  </article>
+</section>
+<section class="author" id="about">
+  <div class="wrap split section">
+    <img src="assets/tatiana-about.webp" alt="Татьяна подаёт ньокки с соусом" width="840" height="1493" loading="lazy">
+    <div>
+      <p class="caption">От автора</p>
+      <h2>Татьяна <em>Скрынникова</em></h2>
+      <p>Я нутрициолог и придерживаюсь доказательного подхода к питанию. Для каждого рецепта я рассчитала калорийность, белки, жиры и углеводы на порцию.</p>
+      <p>Если хочешь добавить белка в ужин, открой подборку «От 30 г белка». А когда времени мало, загляни в «Оба условия сразу». Там десять блюд, на которые уходит до 15 минут активной работы.</p>
+      <a class="underlink" href="#inside">Выбрать блюдо по времени и белку</a>
+    </div>
+  </div>
+</section>
+<section class="book-band" id="book" aria-labelledby="book-title">
+  <div class="wrap split section">
+    <figure class="book-pics">
+      <img class="book-quick" src="assets/quick.webp" alt="Страница быстрого выбора из книги" width="783" height="1102" loading="lazy">
+      <img class="book-front" src="assets/cover.webp" alt="Кухня Татьяны. Обложка PDF" width="783" height="1102" loading="lazy">
+    </figure>
+    <div class="offer">
+      <p class="caption">Электронная книга · 131 страница</p>
+      <h2 id="book-title">Кухня <em>Татьяны</em></h2>
+      <ul class="offer-list">
+        <li>100 домашних рецептов с КБЖУ на порцию</li>
+        <li>Быстрый выбор по времени и количеству белка</li>
+        <li>Пять ужинов на двоих и один список покупок</li>
+        <li>Два дополнительных рецепта из Reels</li>
+      </ul>
+      <p class="price">480 ₽ <small>Один PDF · разовая оплата</small></p>
+      <p>После оплаты в ЮKassa вернись на сайт. Когда платёж подтвердится, появится кнопка «Скачать книгу в PDF».</p>
           <p class="offer-status" id="checkout-unavailable" role="status">Загружаем форму оплаты…</p>
-          <p class="offer-status" id="checkout-load-error" role="status" hidden>Не удалось загрузить форму оплаты. Обнови страницу или <a class="underlink" href="mailto:safo.89@mail.ru">напиши в поддержку</a>.</p>
+          <noscript>Включи JavaScript для оплаты и просмотра подборок.</noscript><p class="offer-status" id="checkout-load-error" role="status" hidden>Форма оплаты пока недоступна. Обнови страницу или <a class="underlink" href="mailto:safo.89@mail.ru">напиши в поддержку</a>.</p>
           <form id="checkout-form" class="checkout-form" hidden>
             <label for="receipt-email">Электронная почта для чека</label>
             <input id="receipt-email" name="email" type="email" autocomplete="email" maxlength="100" required>
             <button class="button button-primary" type="submit">Купить книгу за 480 ₽</button>
-            <p class="small-note">Оплата через ЮKassa. После подтверждения вернись на сайт, чтобы скачать PDF.</p>
+            <p class="small-note">Электронная почта нужна для чека. Книгу скачай на странице заказа.</p>
             <p class="checkout-error" id="checkout-error" role="alert" hidden></p>
           </form>
-          <div class="offer-actions">
-            <a class="button button-outline" href="probnaya-glava.pdf" download="Kukhnya_Tatiany_3_recepta.pdf">Скачать 3 рецепта</a>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <section class="wrap section faq" id="faq" aria-labelledby="faq-title">
-      <h2 id="faq-title">Вопросы <em>о книге.</em></h2>
-      <div class="faq-list">
-        <details>
-          <summary>Что входит в книгу?</summary>
-          <p>Один PDF со 100 домашними рецептами с КБЖУ, меню из пяти ужинов на двоих и общим списком покупок. Ссылка на меню есть прямо на обложке.</p>
-        </details>
-        <details>
-          <summary>Ужин готовится за 15 минут?</summary>
-          <p>Около 15 минут занимают подготовка продуктов и работа у плиты. Полное время пяти ужинов — от 25 до 55 минут без учёта размораживания и дополнительных гарниров.</p>
-        </details>
-        <details>
-          <summary>Что я получу во фрагменте?</summary>
-          <p>В PDF-фрагменте три полных рецепта с граммовками и шагами. Невидимый яблочный пирог из Reels можно открыть отдельно на этой же странице.</p>
-        </details>
-        <details>
-          <summary>Подойдёт ли книга для телефона?</summary>
-          <p>Да. PDF открывается в обычной программе для чтения, а кликабельное оглавление помогает перейти прямо к нужному рецепту.</p>
-        </details>
-        <details>
-          <summary>Нужна ли специальная техника?</summary>
-          <p>Большинство блюд готовится на сковороде, в кастрюле или духовке. Посуда и техника указаны в самом рецепте.</p>
-        </details>
-        <details>
-          <summary>Где смотреть КБЖУ?</summary>
-          <p>Калорийность, белки, жиры и углеводы указаны на одну порцию в основных рецептах и в карточках меню на будни.</p>
-        </details>
-      </div>
-    </section>
-  </main>
+    </div>
+  </div>
+</section>
+<section class="wrap section faq" id="faq">
+  <h2>Вопросы <em>о книге</em></h2>
+  <div>
+    <details><summary>Можно посмотреть книгу до покупки?</summary><p>Да. <a href="#recept-piroga">Открой яблочный пирог</a> и скачай его карточку. В <a href="#inside">быстром выборе</a> можно посмотреть названия всех блюд, время и белок на порцию.</p></details>
+    <details><summary>Блюдо будет готово через 15 минут?</summary><p>У 40 рецептов до 15 минут занимает активная работа. Например, на салат с тунцом уйдут все 15 минут, а курице по-тоскански понадобится ещё 20 минут на плите.</p></details>
+    <details><summary>Какие рецепты входят в сотню?</summary><p>В девяти разделах 100 пронумерованных рецептов. Меню на двоих использует блюда из книги в других пропорциях. Зефир и чечевичные ньокки добавлены отдельно.</p></details>
+    <details><summary>Как открыть книгу на телефоне?</summary><p>Скачай PDF и сохрани в файлы телефона. Открой в приложении для чтения PDF, которое поддерживает внутренние ссылки. На обложке нажми «Быстрый выбор» или «Открыть содержание».</p></details>
+    <details><summary>Как читать КБЖУ?</summary><p>В карточке указаны калории, белки, жиры и углеводы на порцию или штуку. Раздели готовое блюдо на указанное число порций. Значения округлены и зависят от марки продуктов.</p></details>
+    <details><summary>Куда придёт книга после оплаты?</summary><p>Книга открывается по кнопке на странице заказа после возврата из ЮKassa. Электронная почта нужна для чека.</p></details>
+    <details><summary>Деньги списались, а кнопки скачивания нет. Что делать?</summary><p>На странице заказа нажми «Проверить снова», если кнопка появилась. Если ссылка не открылась, <a href="mailto:safo.89@mail.ru">напиши в поддержку</a>. Укажи дату покупки и адрес для чека.</p></details>
+  </div>
+</section>
+</main>
   <footer class="shop-footer">
     <div class="wrap footer-inner">
       <a class="mark" href="#top">Кухня <i>Татьяны</i><span>.</span></a>
@@ -326,22 +229,20 @@
       <p>ИНН 072197944450 <span aria-hidden="true">·</span> ОГРНИП 316237500066465</p>
     </div>
   </footer>
-  <dialog id="recipe-dialog" aria-labelledby="dialog-title">
-    <div class="dialog-toolbar">
-      <form method="dialog"><button class="button button-outline" type="submit">Закрыть</button></form>
+
+<dialog id="catalog" aria-labelledby="cat-title">
+  <div class="modal-head">
+    <div class="minihead"><p class="caption">Кухня Татьяны · содержание</p><form method="dialog"><button class="close" type="submit" aria-label="Закрыть">×</button></form></div>
+    <h2 id="cat-title">Все 100 рецептов</h2>
+    <div class="filters" aria-label="Подборки">
+      <button type="button" data-filter="3">Все 100</button>
+      <button type="button" data-filter="0">До 15 мин</button>
+      <button type="button" data-filter="1">От 30 г белка</button>
+      <button type="button" data-filter="2">Оба условия</button>
     </div>
-    <article id="dialog-recipe">
-      <h2 id="dialog-title"></h2>
-      <p id="dialog-meta"></p>
-      <p id="dialog-nutrition"></p>
-      <h3>Продукты</h3>
-      <ul id="dialog-ingredients"></ul>
-      <h3>Приготовление</h3>
-      <ol id="dialog-steps"></ol>
-      <p id="dialog-tip" class="dialog-tip"></p>
-      <p id="dialog-equipment"></p>
-      <a class="underlink dialog-book" href="#book">Купить всю книгу</a>
-    </article>
-  </dialog>
-</body>
-</html>
+    <p class="note">Время работы и общее время идут отдельно. Белок указан на порцию.</p>
+  </div>
+  <div id="catalog-list" tabindex="0" aria-label="Список блюд"></div>
+  <div class="modal-foot"><span>Полные карточки в PDF</span><a class="button button-primary" data-place="selection" href="#book">Купить книгу</a></div>
+</dialog>
+</body></html>
