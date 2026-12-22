@@ -1,0 +1,116 @@
+html{scroll-behavior:auto}
+.hero{grid-template-columns:1fr 1.03fr;gap:5%;padding-block:52px 64px}
+.hero h1{font-size:clamp(50px,5.25vw,75px);line-height:1.02}
+.hero h1 em{display:inline}
+.hero h1 em:before{content:"";display:block}
+.lead{font-size:20px;line-height:1.38;margin:22px 0 0;max-width:480px}
+.intro{color:var(--muted);max-width:475px;font-size:16px}
+.intro strong{color:var(--ink)}
+.hero-copy{padding:0}
+.hero .note{margin-top:11px}
+.hero .actions{gap:20px;margin-top:24px}
+.hero .old-price{font-size:14px;opacity:.8;margin-left:10px;font-weight:400}
+.dish{position:relative;padding-left:9%}
+.dish .mainshot{object-fit:cover;aspect-ratio:1/1.065;width:100%;border-radius:49% 49% 5px 5px}
+.dish .cover{position:absolute;width:34%;bottom:0;left:1%;transform:rotate(-8deg);border-radius:1px 5px 5px 1px;box-shadow:-5px 8px 0 -3px #ece4d0,-6px 10px 0 -3px #24372f,0 11px 26px #25180752}
+.dish figcaption{margin:15px 0 0 30%;text-align:right;font:italic 22px/1.15 var(--serif);letter-spacing:-.03em}
+.dish figcaption span{display:block;color:var(--muted);font:14px/1.6 var(--sans);letter-spacing:0}
+.samplebar{background:var(--ink);color:var(--cream)}
+.samplebar .wrap{display:flex;align-items:center;gap:20px;padding:17px 0}
+.samplebar img{border-radius:50%;object-fit:cover;height:64px;width:64px}
+.samplebar .caption{color:var(--gold);margin-bottom:5px}
+.samplebar div div a{font:26px/1.1 var(--serif);text-decoration:none}
+.samplebar .underlink{margin-left:auto}
+.samplebar a:hover{color:var(--gold)}
+.section{padding-block:65px}
+.weeks{display:grid;grid-template-columns:repeat(4,1fr);margin-bottom:22px;border-bottom:1px solid var(--line)}
+.weeks button{padding:12px 0;font-weight:600;min-height:44px}
+.weeks [aria-pressed=true]{background:var(--ink);color:var(--paper);border-radius:5px 5px 0 0}
+.planner{display:grid;grid-template-columns:1.35fr 1fr;gap:5%;align-items:start}
+.meal,#goods label{cursor:pointer;display:flex;align-items:center;gap:18px;padding:12px 0;border-bottom:1px solid var(--line)}
+.meal img{object-fit:cover;border-radius:4px;width:80px;height:76px}
+.meal>span{display:grid;line-height:1.3;gap:4px}
+.meal small{color:var(--wine);font-weight:bold;font-size:13px;text-transform:uppercase;letter-spacing:.07em}
+.meal span span{font-size:14px;color:var(--muted)}
+.meal input,#goods input{width:20px;height:20px;flex-shrink:0;margin:0;accent-color:var(--ink)}
+.meal:has(:not(:checked)[type=checkbox]) img{opacity:.55}
+.basket{background:var(--sage);padding:30px;border-radius:6px}
+.basket h3{font-size:34px}
+.portion{display:flex;align-items:center;justify-content:space-between;margin:16px 0 25px}
+select,#lookup,textarea{font:16px var(--sans);padding:10px 16px;border:1px solid #9a9985;border-radius:4px;background:var(--cream);color:var(--ink)}
+#lookup{width:100%;margin-bottom:10px}
+#peek{margin:12px 0 4px;line-height:1.65}
+.basket .button{width:100%;margin-top:14px}
+#tip,.guide{margin-top:18px}
+#groceries .scroll{overflow:auto;overscroll-behavior:contain;padding:0 30px 24px}
+#groceries h3{font-size:24px;padding-top:24px}
+#goods label{padding:10px 0;min-height:44px;gap:12px}
+#goods input:checked+span{text-decoration:line-through;color:var(--muted)}
+#weights,#reset,#copytext{margin-top:16px}
+#copytext{width:100%;height:130px}
+#dock{display:none}
+#inside{padding-top:22px}
+.previews{padding-bottom:30px}
+#book{scroll-margin-top:24px}
+@media(min-width:761px) and (max-width:1000px){
+.header nav a:nth-child(3){display:none}
+.hero .actions{gap:12px}
+.hero h1{font-size:5.7vw}
+.dish figcaption{font-size:19px}
+.meal{gap:10px}.meal img{width:58px;height:58px}
+.basket{padding:20px}
+}
+@media(max-width:760px){
+.hero{display:flex;flex-direction:column;align-items:stretch;padding:24px 0 28px;gap:16px}
+.hero-copy{display:contents}
+.hero h1{font-size:clamp(34px,10.4vw,54px);line-height:1.04;margin:0}
+.hero h1 em:before,.hero h1 br{display:none}
+.hero h1 em:after{content:""}
+.hero .caption{font-size:11px;margin-bottom:-7px}
+.dish{order:1;padding-left:8%}
+.dish .mainshot{aspect-ratio:1.72;max-height:300px;border-radius:90px 4px 4px 4px}
+.dish .cover{width:29%;left:2%;bottom:4%}
+.dish figcaption{font-size:18px;margin:9px 0 0 27%}
+.dish figcaption span{font-size:12px}
+.hero .lead{order:2;font-size:17px;max-width:none;margin:0}
+.hero .intro{order:3;margin:-6px 0 0;font-size:15px;max-width:none}
+.hero .actions{order:4;display:flex;gap:10px;margin:0}
+.hero .actions a:first-child{width:100%;min-height:51px;font-size:17px}
+.hero .actions a:last-child{text-align:center;width:100%;padding:5px}
+.hero .note{display:none}
+.samplebar .wrap{gap:12px}
+.samplebar .caption{font-size:10px}
+.samplebar img{width:48px;height:48px}
+.samplebar div div a{font-size:19px}
+.samplebar .underlink{font-size:0;text-decoration:none}
+.samplebar .underlink span{font-size:20px}
+.section{padding-block:40px}
+.section-head{gap:12px;margin-bottom:20px}
+.section-head p{max-width:none;justify-self:start}
+.weeks{margin-bottom:6px}
+.weeks button{font-size:14px}
+.planner{display:block}
+.meal{gap:10px}
+.meal img{width:16vw;height:17vw;max-width:85px;max-height:85px}
+.meal strong{font-size:15px}.meal span span,.meal small{font-size:12px}
+.basket{margin-top:18px;padding:22px}
+#groceries .scroll{padding-inline:16px}
+#dock{position:fixed;inset:auto 0 0;z-index:3;display:flex;align-items:center;justify-content:space-around;gap:12px;padding:9px 5% calc(9px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--paper)}
+#dock .button{flex:1}
+#dock a:first-child{padding:9px 12px}
+.book-pics{display:none}
+.book-band .section{padding-block:32px}
+#book h2{margin-top:8px;font-size:37px}
+.offer-list,.checkout-form,.price{margin-top:14px}
+#book .price{margin-bottom:12px}
+.offer-list li{margin-bottom:4px}
+#catalog .modal-head .note{display:none}
+#lookup{padding-block:8px}
+.modal-head h2{margin-bottom:9px}
+}
+@media(max-width:370px){
+.weeks button{font-size:12px}
+#groceries .button{font-size:13px;padding:10px 7px}
+.dish figcaption{font-size:16px}
+}
+@media(max-height:520px){dialog[open]{overflow:auto;display:block}#catalog-list,.scroll{overflow:visible!important}}

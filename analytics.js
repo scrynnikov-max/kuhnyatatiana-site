@@ -61,7 +61,12 @@
       return sent;
     } catch {}
   }
-  window.ktFunnel = Object.freeze({payment,start});
+  function interaction(name) {
+    if (active && ['menu_week','shopping_list','copy_list','open_catalog','free_recipe','guide_pdf','checkout_view'].includes(name)) {
+      try { window.ym(meter, 'reachGoal', name); } catch {}
+    }
+  }
+  window.ktFunnel = Object.freeze({payment,start,interaction});
   if (document.getElementById('headline')) {
     start();
     track('view_item');

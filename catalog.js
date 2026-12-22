@@ -1014,9 +1014,17 @@ const recipes = [
     node.textContent = value;
     return node;
   };
+  const input = document.getElementById('lookup');
+  const normal = s => s.toLowerCase().replaceAll('ё','е');
+  let current = 3;
+  input.addEventListener('input', () => render(current));
   function render(key) {
-    const selected = recipes.filter(criteria[key]);
+    current = key;
+    const tokens = normal(input.value.trim()).split(/\s+/);
+    const selected = recipes.filter(criteria[key]).filter(r=> tokens.every(t=>normal(r.title).includes(t)));
+
     const fragment = document.createDocumentFragment();
+    if (!selected.length) fragment.append(build('p','Ничего не нашлось. Измени запрос или выбери «Все 100».'));
     let category;
     document.getElementById('cat-title').textContent = labels[key] + ' · ' + selected.length;
     for (const f of filters) f.setAttribute('aria-pressed', String(Number(f.dataset.filter) === key));
@@ -1030,7 +1038,7 @@ const recipes = [
       const title = build('strong', row.title);
       const times = build('small', 'Работа ' + row.time + ' · всего ' + row.total + ' · ' + row.protein + ' г белка');
       const body = document.createElement('div');
-      body.append(title, times);
+      body.append(title, times, build('small','Стр. '+row.page));
       if (row.n === 90) {
         const sample = build('a', 'Открыть рецепт');
         sample.href = '#recept-piroga';
@@ -1044,6 +1052,7 @@ const recipes = [
   }
   for (const trigger of document.querySelectorAll('[data-group]')) {
     trigger.addEventListener('click', () => {
+      input.value = '';
       render(Number(trigger.dataset.group));
       box.showModal();
       results.scrollTop = 0;
