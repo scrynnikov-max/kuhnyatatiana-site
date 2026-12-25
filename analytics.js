@@ -62,7 +62,7 @@
     } catch {}
   }
   function interaction(name) {
-    if (active && ['menu_week','shopping_list','copy_list','open_catalog','free_recipe','guide_pdf','checkout_view'].includes(name)) {
+    if (active && ['menu_week','shopping_list','copy_list','open_catalog','free_recipe','guide_pdf','checkout_view','checkout_error','checkout_submit'].includes(name)) {
       try { window.ym(meter, 'reachGoal', name); } catch {}
     }
   }

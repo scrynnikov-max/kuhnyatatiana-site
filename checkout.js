@@ -39,11 +39,13 @@ function initBookPurchase(form) {
   }).finally(() => {
     document.getElementById('checkout-unavailable').hidden = true;
     document.getElementById('checkout-load-error').hidden = !form.hidden;
+    if(form.hidden) window.ktFunnel?.interaction?.('checkout_error');
   });
 
   form.addEventListener('submit', async event => {
     event.preventDefault();
     if (submit.disabled) return;
+    window.ktFunnel?.interaction?.('checkout_submit');
     const email = form.elements.email.value.trim();
     const now = Math.floor(Date.now() / 1000);
     if (!attempt || attempt.email !== email || now - attempt.created_at > 14 * 60) {
@@ -75,6 +77,7 @@ function initBookPurchase(form) {
         : e.message;
       error.hidden = false;
       submit.disabled = false;
+      window.ktFunnel?.interaction?.('checkout_error');
     }
   });
 }
