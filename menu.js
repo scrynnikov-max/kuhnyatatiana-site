@@ -89,7 +89,7 @@
   box.querySelector('a').onclick=()=>box.close();
   document.addEventListener('click',e=>{
     if(e.target.closest('[data-group]'))event('open_catalog');
-    if(e.target.closest('[href="#recept-piroga"],[href="apple-pie.pdf"]'))event('free_recipe');
+    if(e.target.closest('#page120,[href="#dinner"],[href="#recept-piroga"],[href="apple-pie.pdf"]'))event('free_recipe');
     if(e.target.closest('[href="menu.pdf"]'))event('guide_pdf');
   });
   renderWeek();

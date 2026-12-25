@@ -114,3 +114,27 @@ select,#lookup,textarea{font:16px var(--sans);padding:10px 16px;border:1px solid
 .dish figcaption{font-size:16px}
 }
 @media(max-height:520px){dialog[open]{overflow:auto;display:block}#catalog-list,.scroll{overflow:visible!important}}
+.dish{padding:0}
+.dish .mainshot{height:auto;aspect-ratio:1;max-height:none;border-radius:12px}
+.dish figcaption{font:12px/1.3 var(--sans);text-align:center;letter-spacing:0;margin:9px 0 0;color:var(--muted)}
+#dinner{background:var(--ink);color:var(--paper)}
+.taste{display:grid;grid-template-columns:1fr .85fr;align-items:center;gap:8%;padding-block:52px}
+.taste h2,.taste h2 em,.taste .underlink{color:inherit}
+.taste .caption,.taste h2 em{color:var(--gold)}
+.taste p{max-width:470px;margin-block:16px;line-height:1.55}
+.taste .button{background:var(--gold);color:var(--ink);margin:10px 0 18px}
+.taste .underlink{display:block;width:fit-content}
+#page120{text-align:center;font-size:14px;color:inherit}
+#page120 img{width:100%;height:auto;margin-bottom:12px;box-shadow:0 12px 25px #0003}
+@media(max-width:760px){
+.dish{width:min(100%,360px);align-self:center}
+.dish figcaption{font-size:11px;margin-top:6px}
+.hero .intro{order:5}
+.hero .lead{font-size:16px}
+.hero{gap:13px;padding-block:19px}
+.taste,.taste>div{display:contents}
+#dinner{display:flex;flex-direction:column;padding:28px 5%;align-items:stretch}
+.taste p{margin-block:8px}
+.taste .button,.taste .underlink{order:2;align-self:center;text-align:center;font-size:15px}
+#page120{width:min(100%,400px);margin:14px auto}
+}
