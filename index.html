@@ -1,321 +1,319 @@
 <!doctype html>
-<html lang="ru">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf6ed">
-  <meta name="description" content="Невидимый яблочный пирог — рецепт бесплатно. Выбери из 14 десертов, загляни в книгу из 100 рецептов с КБЖУ и собери меню на 4 недели.">
-  <meta property="og:title" content="Кухня Татьяны · Какой десерт приготовим?">
-  <meta property="og:description" content="14 десертов с фото и временем приготовления. Невидимый яблочный пирог — бесплатно. В книге 100 рецептов с КБЖУ.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://kuhnyatatiana.ru/">
-  <meta property="og:image" content="https://kuhnyatatiana.ru/assets/s90.jpeg">
-  <link rel="stylesheet" href="styles.css?v=dec22">
-  <script defer src="analytics.js?v=28"></script>
-  <script defer src="catalog.js?v=dec22"></script>
-  <script defer src="checkout.js?v=26"></script>
-  <link rel="canonical" href="https://kuhnyatatiana.ru/">
-  <link rel="stylesheet" href="menu.css?v=26">
-  <script defer src="dinners.js?v=1"></script>
-  <script defer src="menu.js?v=26"></script>
-  <title>Кухня Татьяны — 100 рецептов с КБЖУ и меню на 4 недели</title>
-<link rel="stylesheet" href="sweet.css?v=28">
-  <script defer src="sweet.js?v=28"></script>
-</head>
-<body>
-<a class="skip" href="#main">К содержанию</a>
-<header class="header" id="top">
-  <div class="wrap header-inner">
-    <a class="mark" href="#top">Кухня <i>Татьяны</i><span>.</span></a>
-    <nav aria-label="По книге">
-      <a href="#deserty">Десерты</a><a href="#contents">Меню на 4 недели</a>
-      <a href="#recipes">Что в книге</a><a href="#faq">Вопросы</a>
-    </nav>
-    <a class="button button-outline" data-place="header" href="#book">Купить за 480 ₽</a>
-  </div>
-</header>
-<main id="main">
-<section class="wrap hero" aria-labelledby="headline">
-  <div class="hero-copy">
-    <p class="caption">Кухня Татьяны　/　100 рецептов в PDF</p>
-    <h1 id="headline">Так много яблок.<br> <em>А где же тесто?</em></h1>
-    <p class="lead">На 650 г яблок здесь всего 75 г муки. Открой рецепт невидимого пирога и сохрани его в PDF.</p>
-    <div class="actions">
-      <a class="button button-primary" href="#recept-piroga">Открыть рецепт бесплатно ↓</a>
-      <a class="underlink" href="#book" data-place="hero">Купить книгу за 480 ₽</a>
-    </div>
-    <p class="intro">В книге нутрициолога Татьяны Скрынниковой — 100 рецептов с фото, граммовками и КБЖУ, в том числе 14 десертов.</p>
-    <div class="shortcut"><a href="#deserty">Все 14 десертов</a><a href="#contents">Меню на 4 недели</a></div>
-  </div>
-  <div class="mosaic">
-    <a href="#recept-piroga"><img src="assets/s90.jpeg" width="295" height="290" alt="Невидимый яблочный пирог в разрезе" fetchpriority="high"><span>№ 90　·　Пирог</span></a>
-    <a href="#dessert-93"><img src="assets/s93.jpeg" width="295" height="290" alt="Шоколадный творожный крем с ягодами"><span>Крем</span></a>
-    <a href="#dessert-99"><img src="assets/s99.jpeg" width="295" height="290" alt="Трюфели с черносливом и орехами"><span>Трюфели</span></a>
-  </div>
-</section>
-<section id="deserty" aria-labelledby="pick-title">
- <div class="wrap section">
- <p class="caption">Листай книгу　/　Десерты и сладкая выпечка</p>
- <h2 id="pick-title">Что будет <em>к чаю?</em></h2>
- <div id="flavors" aria-label="Выбрать подборку" role="group">
- <button data-flavor="all" aria-pressed="true">Все 14</button>
- <button data-flavor="cold" aria-pressed="false">Без духовки</button>
- <button data-flavor="choc" aria-pressed="false">Шоколад</button>
- <button data-flavor="fast" aria-pressed="false">До 15 мин работы</button>
- <button data-flavor="liked" aria-pressed="false">Мои ♡ <span id="like-count">0</span></button>
- </div>
- <div id="shelf">
- <div class="viewer">
-   <div class="sweet-img"><img id="s-img" src="assets/s90.jpeg" width="295" height="290" alt="Невидимый яблочный пирог"><button id="s-heart" aria-pressed="false" aria-label="Добавить в избранное">♡</button></div>
-   <div class="switch"><button id="s-prev" aria-label="Предыдущий десерт">←</button><span id="position">1 / 14</span><button id="s-next" aria-label="Следующий десерт">→</button></div>
- </div>
- <div class="sweet-content">
-  <div aria-live="polite" aria-atomic="true">
-   <p class="caption" id="s-num">Рецепт № 90　·　Стр. 105</p>
-   <h3 id="s-title">Невидимый яблочный пирог</h3>
-   <p id="s-desc"></p>
-   <dl id="s-facts"><dt>Работа</dt><dd id="s-active"></dd><dt>Всего</dt><dd id="s-total"></dd><dt id="s-unit"></dt><dd id="s-kb"></dd></dl>
-  </div>
-  <div class="actions"><a href="#recept-piroga" id="s-pie" class="underlink">Рецепт бесплатно ↓</a><a href="#book" id="s-pay" data-place="sweet90" class="button button-primary">Все 100 рецептов за 480 ₽</a></div>
-  <button type="button" class="underlink" id="s-copy">Поделиться десертом</button>
-  <p class="note" role="status" id="notice"></p>
-  <input readonly aria-label="Ссылка на десерт" id="s-url" hidden>
- </div>
- </div>
- <div id="s-empty" hidden><p>Нажми на сердечко у фото, чтобы сохранить десерт в этом браузере.</p><button id="s-return" class="button button-outline">Смотреть все десерты</button></div>
- <div id="thumbs" role="group" aria-label="Листать по фото"></div>
- <p class="note">Здесь можно выбрать десерт и узнать время и КБЖУ. Полный рецепт пирога открыт бесплатно. Граммовки и шаги для остальных блюд — в книге.</p>
- <a class="underlink" id="guide-sweet" href="deserty.pdf" download="Tatiana_14_desertov.pdf">Скачать обзор 14 десертов в PDF</a>
- <noscript><a href="#recept-piroga">Перейти к пирогу</a>. Для выбора других десертов включи JavaScript.</noscript>
- </div>
-</section>
-  <article class="wrap pie" id="recept-piroga">
-    <div class="pie-heading">
-      <p class="caption">Рецепт № 90 · целиком</p>
-      <h2>Невидимый <em>яблочный пирог</em></h2>
-      <img src="assets/r90.webp" width="295" height="290" alt="Тонкие яблочные слои на срезе пирога" loading="lazy">
-    </div>
-    <div class="pie-content">
-      <p class="caption">8 ломтиков · 25 минут работы</p>
-      <p>Всего около 75 минут плюс охлаждение. На ломтик примерно 155 ккал, 3 г белка, 4 г жиров и 25 г углеводов.</p>
-          <h3>Продукты</h3>
-          <ul class="pie-ingredients">
-            <li>650 г очищенных яблок без сердцевин</li>
-            <li>2 яйца</li>
-            <li>65 г сахара</li>
-            <li>105 мл молока</li>
-            <li>25 г сливочного масла</li>
-            <li>75 г пшеничной муки</li>
-            <li>5 г разрыхлителя</li>
-            <li>5 мл ванильного экстракта</li>
-            <li>щепотка соли</li>
-          </ul>
-          <h3>Приготовление</h3>
-          <ol class="pie-steps">
-            <li>Разогрей духовку до 175 °C. Застели пергаментом форму около 20 × 10 см и глубиной от 6 см. Нарежь яблоки очень тонкими ломтиками.</li>
-            <li>Взбей яйца с сахаром венчиком. Влей молоко и растопленное тёплое масло. Вмешай муку, разрыхлитель, ваниль и соль.</li>
-            <li>Перемешай яблоки с тестом и уложи слоями. Выпекай 45–55 минут до плотного центра. Полностью остуди перед нарезкой.</li>
-          </ol>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ужин и кое-что к чаю · 105 рецептов · Кухня Татьяны</title><style>@font-face{font-family:Title;font-style:normal;src:url(assets/3dc81f16955630.woff)}@font-face{font-family:Title;font-style:italic;src:url(assets/ff4ce491a059b8.woff)}@font-face{font-family:Body;font-style:normal;src:url(assets/4a234f76b9f4c1.woff)}.photo{background-image:url(assets/1385ff4fdfc3cc.webp)}*{box-sizing:border-box}
+:root{--ink:#193f35;--paper:#fcf9f1;--rust:#a23f24;--line:#c8ccbd;--sage:#e7eddf}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.48 Body,Arial,sans-serif}
+h1,h2,h3,p{margin:0 0 .65em}
+h1,h2,h3,.logo,.cover,.num{font-family:Title,Georgia,serif;font-weight:400;line-height:1.04;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(38px,5vw,71px);margin-bottom:20px}
+h1.variant{font-size:clamp(32px,4vw,55px)}
+h2{font-size:clamp(36px,4vw,54px)}
+h3{font-size:26px}
+i,.num{color:var(--rust)}
+small,.tag,.meta,.label,.proof{font-size:13px;line-height:1.45}
+.label,.tag{font-weight:bold;letter-spacing:.085em;text-transform:uppercase;color:var(--rust);margin-bottom:15px}
+button,input{font:inherit;color:inherit}button,summary{cursor:pointer}a{color:inherit}
+.wrap{width:min(1060px,90%);margin:auto}
+header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:18px 0;border-bottom:1px solid var(--line)}
+.logo{font-size:clamp(22px,3vw,31px);font-style:italic;letter-spacing:-.04em}
+.cta{display:inline-block;text-align:center;padding:15px 26px;background:var(--rust);color:white;text-decoration:none;border:none;border-radius:6px;line-height:1.32;font-weight:bold}
+.cta:hover{background:#86341e}
+header .cta{font-size:14px;padding:11px 17px;background:var(--ink)}
 
-      <p class="tip">У яблок с плотной мякотью слои на срезе видны особенно хорошо.</p>
-      <div class="actions">
-        <a class="button button-outline" href="apple-pie.pdf" download="Tatiana_Apple_Pie.pdf">Скачать рецепт в PDF</a>
-        <a class="button button-primary" data-place="pie" href="#book">Купить книгу за 480 ₽</a>
-      </div>
-    </div>
-  </article>
-<div class="samplebar"><div class="wrap">
-<img src="assets/cover.webp" width="60" height="84" alt="Обложка книги" loading="lazy">
-<div><p class="caption">Что ещё внутри?</p><button class="underlink" data-group="3" aria-haspopup="dialog">Содержание книги · 100 блюд</button></div>
-<a class="underlink" href="#contents">Выбрать ужины <span>↓</span></a>
-</div></div>
-<section id="dinner"><div class="wrap taste">
-<div><p class="caption">Среда · Рецепт из книги</p>
-<h2>Курица <em>по‑тоскански</em></h2>
-<p>На двоих · 15 минут работы · 35 минут всего</p>
-<p>В среду к курице с вялеными томатами понадобится 120 мл сливок. Остальные 80 мл из пачки пойдут в четверг в нут с томатами и шпинатом.</p>
-<a class="button button-primary" data-place="sample" href="#book">Купить все 100 рецептов за 480 ₽</a>
-<a class="underlink" href="#contents">Собрать меню на неделю ↓</a></div>
-<a href="assets/wednesday.webp" target="_blank" rel="noopener" id="page120"><img src="assets/wednesday.webp" width="1080" height="1520" loading="lazy" alt="Страница 120. Курица по-тоскански. Открыть крупнее"><span>Увеличить страницу ↗</span></a>
-</div></section>
-<section class="wrap section" id="contents">
-  <div class="section-head"><h2>20 ужинов <em>на будни</em></h2>
-  <p>Оставь галочки у нужных блюд и укажи число порций. Список можно взять в магазин бесплатно. Рецепты ждут в книге на указанных страницах.</p></div>
-  <div class="weeks" aria-label="Выбери неделю">
-    <button aria-pressed="true">Неделя 1</button><button aria-pressed="false">Неделя 2</button><button aria-pressed="false">Неделя 3</button><button aria-pressed="false">Неделя 4</button>
-  </div>
-  <div class="planner" id="bonus">
-    <div id="dishes"></div>
-    <aside class="basket">
-      <h3>Список покупок</h3>
-      <div class="portion"><label for="serves">Порций на ужин</label><select id="serves" aria-label="Порций на ужин"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
-      <p class="caption" id="summary" aria-live="polite"></p>
-      <div id="peek"></div>
-      <button class="button button-outline" id="showlist" aria-haspopup="dialog">Весь список покупок</button>
-      <p class="note" id="tip"></p>
-      <a class="button button-primary" href="#book" data-place="menu">Купить книгу за 480 ₽</a>
-    </aside>
-  </div>
-  <noscript>Включи JavaScript для расчёта или <a href="menu.pdf">открой меню на четыре недели в PDF</a>.</noscript>
-  <p class="note guide">Время указано для исходного рецепта. При изменении порций время готовки может отличаться. <a href="menu.pdf" target="_blank" rel="noopener">Меню на двоих в PDF</a></p>
-</section>
-<section class="wrap choose" id="inside" aria-label="Быстрый выбор">
-  <div class="minihead"><p class="caption">Быстрый выбор</p><p>Выбери подборку</p></div>
-  <div class="stats">
-    <button class="stat" type="button" data-group="0" aria-label="40 рецептов до 15 минут активной работы" aria-haspopup="dialog"><b>40</b><span>до 15 минут<br> активной работы</span><i aria-hidden="true">↗︎</i></button>
-    <button class="stat" type="button" data-group="1" aria-label="33 блюда от 30 г белка на порцию" aria-haspopup="dialog"><b>33</b><span>от 30 г белка<br> на порцию</span><i aria-hidden="true">↗︎</i></button>
-    <button class="stat" type="button" data-group="2" aria-label="10 рецептов по обоим условиям" aria-haspopup="dialog"><b>10</b><span>подходят по обоим<br> условиям</span><i aria-hidden="true">↗︎</i></button>
-  </div>
-  <p class="note">Время на подготовку и работу у плиты указано отдельно от общего. Десять рецептов входят сразу в обе подборки.</p>
-</section>
-<section class="wrap section previews" id="recipes">
-  <div class="section-head">
-    <h2>Что есть <em>в книге</em></h2>
-    <p>От завтраков до десертов. В каждой карточке есть фото, продукты в граммах, шаги приготовления и КБЖУ.</p>
-  </div>
-  <div class="examples">
-    <article>
-      <img src="assets/r10.webp" width="295" height="290" alt="Голландский блин Dutch Baby с яблоками и корицей" loading="lazy">
-      <div class="folio"><span>№ 10</span> <span>15 г белка</span></div>
-      <h3>Голландский блин Dutch Baby с яблоками и корицей</h3>
-      <p>Активно 15 мин · всего 35–40 мин</p>
-    </article>
-    <article>
-      <img src="assets/r44.webp" width="295" height="290" alt="Курица по-тоскански в сливочном соусе с вялеными томатами" loading="lazy">
-      <div class="folio"><span>№ 44</span> <span>45 г белка</span></div>
-      <h3>Курица по-тоскански в сливочном соусе с вялеными томатами</h3>
-      <p>Активно 15 мин · всего 35 мин</p>
-    </article>
-    <article>
-      <img src="assets/r92.webp" width="295" height="290" alt="Лимонный поссет — сливочный десерт без выпечки" loading="lazy">
-      <div class="folio"><span>№ 92</span> <span>3 г белка</span></div>
-      <h3>Лимонный поссет — сливочный десерт без выпечки</h3>
-      <p>Активно 15 мин · всего 25 мин + 4 ч охлаждения</p>
-    </article>
-  </div>
-  <div class="actions">
-    <button type="button" class="button button-outline" data-group="3" aria-haspopup="dialog">Посмотреть все 100 блюд</button>
-    <a href="#book" data-place="catalog" class="underlink">Купить книгу</a>
-  </div>
-</section>
-<section class="wrap section reels" id="reels">
-  <div class="section-head">
-    <h2>Хиты <em>из Reels</em></h2>
-    <p>Зефир и ньокки идут в дополнение к сотне рецептов. А <a href="#recept-piroga">пирог из основного раздела</a> можно приготовить прямо сейчас.</p>
-  </div>
-  <div class="pair">
-    <article><img src="assets/zephyr.webp" alt="Пористые кубики яблочного зефира" width="900" height="490" loading="lazy">
-      <p class="caption">Дополнение 01 · стр. 130</p>
-      <h3>Яблочный зефир без добавленного сахара</h3>
-      <p>Сколько воды оставить для желатина и как по следам от венчиков понять, что пора перекладывать массу в форму.</p>
-    </article>
-    <article><img src="assets/gnocchi.webp" alt="Зелёные ньокки и сливочный соус" width="900" height="490" loading="lazy">
-      <p class="caption">Дополнение 02 · стр. 131</p>
-      <h3>Зелёные чечевичные ньокки с горгонзолой</h3>
-      <p>Как проверить тесто на одной подушечке. На порцию без соуса приходится около 20,5 г белка, с соусом — 26,5 г.</p>
-    </article>
-  </div>
 
-</section>
-<section class="author" id="about">
-  <div class="wrap split section">
-    <img src="assets/tatiana-about.webp" alt="Татьяна подаёт ньокки с соусом" width="840" height="1493" loading="lazy">
-    <div>
-      <p class="caption">От автора</p>
-      <h2>Татьяна <em>Скрынникова</em></h2>
-      <p>Я нутрициолог и придерживаюсь доказательного подхода к питанию. Для каждого рецепта я рассчитала калорийность, белки, жиры и углеводы на порцию.</p>
-      <p>Если хочешь добавить белка в ужин, открой подборку «От 30 г белка». А когда времени мало, загляни в «Оба условия сразу». Там десять блюд, на которые уходит до 15 минут активной работы.</p>
-      <a class="underlink" href="#inside">Выбрать блюдо по времени и белку</a>
-    </div>
-  </div>
-</section>
-<section class="book-band" aria-labelledby="book-title">
-  <div class="wrap split section">
-    <figure class="book-pics">
-      <img class="book-quick" src="assets/quick.webp" alt="Страница быстрого выбора из книги" width="783" height="1102" loading="lazy">
-      <img class="book-front" src="assets/cover.webp" alt="Кухня Татьяны. Обложка PDF" width="783" height="1102" loading="lazy">
-    </figure>
-    <div class="offer" id="book">
-      <p class="caption">Электронная книга · PDF для телефона</p>
-      <h2 id="book-title">Кухня <em>Татьяны</em></h2>
-      <ul class="offer-list">
-        <li>100 рецептов с фото, граммовками и КБЖУ</li>
-        <li>В их числе <a href="#deserty">14 десертов и сладких блюд</a></li>
-        <li>Быстрый выбор по времени и количеству белка</li>
-        <li>Пять ужинов на двоих и список покупок в книге</li>
-        <li>Отдельно на сайте — меню на четыре недели</li>
-        <li>Бонусы из Reels — яблочный зефир и ньокки</li>
-      </ul>
-      <p class="price">
-        <span class="price-pair">480 ₽ <s class="old-price"><span class="sr-only">Старая цена </span>890 ₽</s></span>
-        <small>Разовая оплата · без подписки</small>
-      </p>
-      <p>После оплаты вернись из ЮKassa и нажми «Скачать книгу в PDF». Сохрани файл на телефоне.</p>
-          <p class="offer-status" id="checkout-unavailable" role="status">Загружаем форму оплаты…</p>
-          <noscript>Включи JavaScript для оплаты и просмотра подборок.</noscript><p class="offer-status" id="checkout-load-error" role="status" hidden>Форма оплаты пока недоступна. Обнови страницу или <a class="underlink" href="mailto:safo.89@mail.ru">напиши в поддержку</a>.</p>
-          <form id="checkout-form" class="checkout-form" hidden>
-            <label for="receipt-email">Электронная почта для чека</label>
-            <input id="receipt-email" name="email" type="email" autocomplete="email" maxlength="100" placeholder="name@example.ru" inputmode="email" autocapitalize="none" spellcheck="false" required>
-            <button class="button button-primary" type="submit">Перейти к оплате · 480 ₽</button>
-            <p class="small-note">Почта нужна для чека. Книгу скачай на странице заказа.</p>
-            <p class="checkout-error" id="checkout-error" role="alert" hidden></p>
-          </form>
 
-    </div>
-  </div>
-</section>
-<section class="wrap section faq" id="faq">
-  <h2>Вопросы <em>о книге</em></h2>
-  <div>
-    <details><summary>Где найти все четыре недели?</summary><p>В разделе <a href="#contents">«20 ужинов на будни»</a> выбери неделю и порции. <a href="menu.pdf">Меню на двоих</a> можно сохранить отдельно. В основной книге на страницах 116–122 собрана первая неделя. Для остальных трёх недель рядом с каждым блюдом указан номер страницы с рецептом.</p></details>
-    <details><summary>Можно посмотреть книгу до покупки?</summary><p>Да. <a href="#recept-piroga">Открой яблочный пирог</a> и скачай его карточку. В <a href="#inside">подборках</a> можно посмотреть названия всех блюд, время и белок на порцию.</p></details>
-    <details><summary>Блюдо будет готово через 15 минут?</summary><p>У 40 рецептов до 15 минут занимает активная работа. Например, для курицы по-тоскански нужно 15 минут работы и около 35 минут от начала до подачи.</p></details>
-    <details><summary>Какие рецепты входят в сотню?</summary><p>В девяти разделах 100 пронумерованных рецептов. Меню на двоих использует блюда из книги в других пропорциях. Зефир и чечевичные ньокки добавлены отдельно.</p></details>
-    <details><summary>Как открыть книгу на телефоне?</summary><p>Скачай PDF и сохрани в файлы телефона. Открой в приложении для чтения PDF, которое поддерживает внутренние ссылки. На обложке нажми «Быстрый выбор» или «Открыть содержание».</p></details>
-    <details><summary>Как читать КБЖУ?</summary><p>В карточке указаны калории, белки, жиры и углеводы на порцию или штуку. Раздели готовое блюдо на указанное число порций. Значения округлены и зависят от марки продуктов.</p></details>
-    <details><summary>Куда придёт книга после оплаты?</summary><p>Книга открывается по кнопке на странице заказа после возврата из ЮKassa. Электронная почта нужна для чека.</p></details>
-    <details><summary>Деньги списались, а кнопки скачивания нет. Что делать?</summary><p>На странице заказа нажми «Проверить снова», если кнопка появилась. Если ссылка не открылась, <a href="mailto:safo.89@mail.ru">напиши в поддержку</a>. Укажи дату покупки и адрес для чека.</p></details>
-  </div>
-</section>
-</main>
-  <footer class="shop-footer">
-    <div class="wrap footer-inner">
-      <a class="mark" href="#top">Кухня <i>Татьяны</i><span>.</span></a>
-      <nav aria-label="Документы и контакты">
-        <a href="https://disk.yandex.ru/i/qHkpM2NH3zodpg">Публичная оферта</a>
-        <a href="https://tatiananutri.ru/privacy.pdf">Политика конфиденциальности</a>
-        <a href="https://disk.yandex.ru/i/lu508php44lXtw">Согласие на обработку данных</a>
-        <a href="mailto:safo.89@mail.ru">Поддержка по почте</a>
-      </nav>
-    </div>
-    <div class="wrap seller-details">
-      <p>ИП Скрынникова Татьяна Владимировна</p>
-      <p>ИНН 072197944450 <span aria-hidden="true">·</span> ОГРНИП 316237500066465</p>
-    </div>
-  </footer>
 
-<dialog id="catalog" aria-labelledby="cat-title">
-  <div class="modal-head">
-    <div class="minihead"><p class="caption">Кухня Татьяны · содержание</p><form method="dialog"><button class="close" type="submit" aria-label="Закрыть">×</button></form></div>
-    <h2 id="cat-title">Все 100 рецептов</h2>
-    <input id="lookup" type="search" aria-label="Поиск по названию" placeholder="Поиск по названию блюда" autocomplete="off"><div class="filters" aria-label="Подборки">
-      <button type="button" data-filter="3">Все 100</button>
-      <button type="button" data-filter="0">До 15 мин работы</button>
-      <button type="button" data-filter="1">От 30 г белка</button>
-      <button type="button" data-filter="2">Оба условия</button>
-    </div>
-    <p class="note">Время работы и общее время идут отдельно. Белок указан на порцию.</p>
-  </div>
-  <div id="catalog-list" tabindex="0" aria-label="Список блюд"></div>
-  <div class="modal-foot"><span>Рецепты в PDF</span><a class="button button-primary" data-place="selection" href="#book">Купить за 480 ₽</a></div>
-</dialog>
-<dialog id="groceries" aria-labelledby="listtitle">
-  <div class="modal-head"><div class="minihead"><p class="caption" id="listweek"></p><form method="dialog"><button class="close" aria-label="Закрыть">×</button></form></div>
-  <h2 id="listtitle">Список покупок</h2><p class="note" id="counts" aria-live="polite"></p></div>
-  <div class="scroll"><div id="goods"></div>
-  <p class="note" id="weights">Вес после очистки, консервы без заливки, крупы и паста сухие. Количество округлено. Вода не включена. Если продукт нужен по вкусу, проверь запасы дома.</p>
-  <button class="underlink" id="reset">Снять отметки</button><textarea id="copytext" aria-label="Текст списка" readonly hidden></textarea></div>
-  <div class="modal-foot"><button id="copy" class="button button-outline">Скопировать</button><a class="button button-primary" href="#book" data-place="list">Книга за 480 ₽</a></div>
-</dialog>
-<div id="dock" hidden><a href="#deserty">Десерты</a><a class="button button-primary" href="#book" data-place="sticky">Купить книгу за 480 ₽</a></div>
-</body></html>
+
+section{padding:clamp(40px,6vw,76px) 0}
+.first{display:grid;grid-template-columns:1.1fr 1fr;gap:0 6%;align-items:center}
+.first .intro{align-self:end}
+.first .text{align-self:start}
+.text p{max-width:51ch;margin:0 0 23px}
+.proof{display:block;margin:10px 0 0;color:#526459}
+.art{grid-column:2;grid-row:1/3;position:relative;display:grid;place-items:center;min-height:450px;background:linear-gradient(130deg,#efe8d9,#e3daca);overflow:hidden;border-radius:5px;isolation:isolate}
+.cover,.leaf{position:absolute;height:80%;aspect-ratio:.72;background:#fffdf6;padding:6% 3% 3%;box-shadow:0 15px 24px #291a0d42,2px 3px 1px #bbae9c;display:flex;flex-direction:column;text-align:center}
+.cover{transform:rotate(-7deg) translateX(-8%);font-size:32px}
+.cover small,.leaf small{font:10px Body;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.cover:before{content:'';position:absolute;inset:0 auto 0 0;width:5%;background:linear-gradient(90deg,#34210d15,#ffffff20,#55331f16,transparent)}
+.leaf{transform:rotate(11deg) translate(15%,-3%);z-index:-1}
+.cover .photo,.leaf img{margin-top:5%;object-fit:cover;flex:1;min-height:0;width:100%;height:0}
+.photo{background-position:center;background-size:cover}
+.sage,aside{background:var(--sage)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.fact{border-top:1px solid #aeb8a9;padding-top:18px;font-size:16px}
+.num{display:block;font-size:56px;margin-bottom:8px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}
+.mainimg{width:100%;height:100%;max-height:580px;object-fit:cover;border-radius:5px}
+.pain{padding:12px 0;border-top:1px solid var(--line);margin:0}
+.bridge{margin-top:20px;font-size:19px;color:var(--rust)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.card{background:var(--paper);border-radius:7px;padding:24px}
+.card:last-child:nth-child(5){grid-column:span 2}
+.card p{margin:0}
+
+
+
+.thumbs{margin:25px auto 15px;gap:14px}
+.thumb{border:1px solid var(--line);padding:12px 8px;background:#fffefb;text-align:left;border-radius:4px}
+.thumb:hover{box-shadow:0 5px 16px #32432a20}
+.thumb b{display:block;font-size:14px;margin-top:12px}
+
+
+
+
+
+
+.recipe{background:#fffefb;padding:clamp(18px,4vw,48px);max-width:760px;margin:38px auto 22px;box-shadow:0 10px 35px #49310a14}
+.ice{display:block;width:100%;aspect-ratio:1.65;object-fit:cover}
+.meta{border-bottom:1px solid var(--line);padding:13px 0;font-weight:bold;margin-bottom:15px}
+ol{padding-left:22px}li{margin:12px 0;padding-left:4px}li::marker{font-weight:bold;color:var(--rust)}
+aside{padding:20px;border-left:3px solid var(--ink)}
+.center{text-align:center}.narrow{max-width:740px;margin:auto}
+.buy{background:var(--ink)}
+.sheet{max-width:650px;margin:auto;background:var(--paper);padding:clamp(20px,5vw,52px);border-radius:7px}
+.sheet .photo{width:78px;aspect-ratio:.78;flex-shrink:0;border-radius:4px}
+.sheet ul{list-style:none;padding:0}.sheet li{padding-left:24px;position:relative}.sheet li:before{content:'✓';position:absolute;left:0;color:var(--rust)}
+.price{border-top:1px solid var(--line);padding-top:17px;margin-top:23px}
+input,.sheet .cta{width:100%;margin:7px 0 12px;padding:15px;border-radius:5px}
+input{border:1px solid var(--line);background:#fffefb}
+button:disabled{cursor:default}
+.portrait{aspect-ratio:4/3;width:100%;object-fit:cover;object-position:center 30%;border-radius:5px}
+details{border-top:1px solid var(--line);padding:16px 0}summary{font-size:18px;font-weight:bold;list-style:none;display:flex;justify-content:space-between;gap:10px}summary::-webkit-details-marker{display:none}summary:after{content:'+';color:var(--rust)}details[open] summary:after{content:'−'}details p{margin:14px 0 0}
+footer{padding:20px 0 40px;border-top:1px solid var(--line);font-size:13px}
+@media(max-width:780px){
+body{font-size:16px}
+header{padding:14px 0}header .cta{font-size:13px;padding:10px 12px}
+.first,.pair,.cards{display:flex;flex-direction:column;align-items:stretch;gap:18px}
+.first{padding:24px 0 38px;gap:14px}
+h1{font-size:clamp(36px,10.6vw,51px);margin:0}
+.label,.tag{font-size:11px;margin-bottom:10px}
+.text p{margin-bottom:15px;line-height:1.4}
+.art{min-height:0;height:clamp(190px,29vh,275px);container-type:size}
+.cover,.leaf{height:82%;padding:4cqh 2.5cqh 2.5cqh}
+.cover{font-size:7.3cqh}.cover small,.leaf small{font-size:2.9cqh;margin-bottom:1.8cqh}
+.cover{transform:rotate(-6deg) translateX(-23%)}.leaf{transform:rotate(9deg) translate(26%,-1%)}
+.cta{width:100%}header .cta{width:auto}.proof{text-align:center;font-size:12px}
+.grid{grid-template-columns:1fr 1fr;gap:14px}
+.fact{font-size:14px}.num{font-size:45px}
+.mainimg{height:215px}.mini{font-size:11px}.thumb b{font-size:12px}
+
+.recipe{margin:28px -3% 18px;font-size:16px}.recipe h2{font-size:33px}.meta{font-size:12px}
+.sheet .photo{width:56px}.sheet h2{font-size:30px}
+}
+h1 i{display:block} h1:not(.variant){font-size:clamp(30px,8.65vw,66px)} @media(min-width:781px){h1:not(.variant){font-size:clamp(39px,4.4vw,65px)}}
+.photo{background-position:45% 45%}
+.recipe .ice{aspect-ratio:1.55;object-position:center 36%;border-radius:4px}
+.recipe h2{line-height:1.12}
+.recipe .meta{line-height:1.6}
+.cover{font-size:clamp(23px,2.4vw,32px);width:auto;padding-inline:12px}
+.cover i{display:block}
+.cover .photo{background-position:46% center}
+.toc{background:var(--paper);border:1px solid #d5dacb;border-radius:7px;margin:17px auto 0;padding:0 24px}
+.toc summary{padding:18px 0;align-items:center;font-size:17px}
+.toc summary:after{font-size:23px}
+.toc .listing{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;padding:14px 0 25px;border-top:solid 1px var(--line)}
+.listing h3{margin:15px 0;letter-spacing:-.02em;color:var(--rust)}
+.listing .item{display:flex;align-items:baseline;gap:14px;margin:9px 0;font-size:16px;line-height:1.37}
+.item em{font-size:12px;letter-spacing:.03em;color:#786556;font-style:normal}
+.buy .photo{background-position:43% center}
+
+.thumb{position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:12px}
+
+
+
+
+
+
+.thumb .mini span.photo{height:100%;padding:0;margin:0}
+.thumb>b{line-height:1.25;color:#254836}
+.legal{font-size:13px;line-height:1.55;display:flex;gap:8px 18px;flex-wrap:wrap;padding-top:12px}
+.legal a,footer a,details a{color:inherit;text-underline-offset:3px;text-decoration-color:#8f9c8b;overflow-wrap:anywhere}
+.legal a:hover,footer a:hover{color:var(--rust)}
+footer{padding-top:32px;line-height:1.55}
+footer .who{font-size:15px}
+footer .row{flex-wrap:wrap;gap:12px;margin-bottom:15px}
+footer .support{font-size:16px}
+.sheet nav{border-top:1px solid var(--line);margin-top:14px}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid #d2703b;outline-offset:3px}
+.narrow>p{max-width:62ch}.first h1{line-height:1.05}
+@media(min-width:781px) and (max-width:1040px){
+.art{min-height:0;height:415px;max-width:100%}.cover,.leaf{height:71%;padding-top:20px}.cover{font-size:26px}
+.grid.thumbs{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:780px){
+.cover{font-size:7.3cqh;padding-inline:2.5cqh}
+
+.toc summary{font-size:16px}.listing .item{font-size:15px}
+.first .text p{margin-bottom:14px}
+.thumb{padding:9px;min-width:0}.thumb>b{text-wrap:balance}
+.sheet nav,.legal{display:grid;gap:7px}
+.recipe .ice{aspect-ratio:1.33}.recipe .meta{font-size:13px}
+footer .row{display:grid;gap:14px}
+}
+@media(max-width:365px){.logo{font-size:20px} header .cta{font-size:12px} .art{height:197px}.label{letter-spacing:.048em} .first .text p{font-size:15px}.recipe h2{font-size:30px}}
+
+.art .cover{padding:0;aspect-ratio:auto;height:88%;width:auto;display:block;border-radius:1px}
+.art .leaf{width:auto;aspect-ratio:.6;height:77%;padding:0;display:block;object-fit:cover;object-position:top}
+.thumb{display:flex;flex-direction:column;text-align:left;gap:8px;cursor:zoom-in}
+.thumb img{width:100%;height:auto;aspect-ratio:.62;object-fit:cover;object-position:top;display:block;border:1px solid var(--line)}
+.thumb b{font-size:clamp(13px,1.3vw,16px)}
+dialog{padding:0;width:min(94vw,540px);max-height:90dvh;border:0;border-radius:9px;background:var(--paper);color:var(--ink);overflow:auto}
+dialog::backdrop{background:#102820cf}dialog div{display:flex;gap:10px;justify-content:space-between;align-items:center;padding:10px 14px;position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line)}dialog img{width:100%;height:auto;display:block}dialog .cta{width:auto;padding:11px 15px;font-size:14px}
+#pay-status{font-size:15px;color:#8f301b}#pay-status:empty{display:none}.legal a{text-decoration:underline;text-underline-offset:3px}
+#order input{font-size:17px}#order button:disabled{opacity:.7;cursor:wait}.recipe .extra{font-size:16px}
+@media(max-width:780px){.art .leaf{transform:rotate(8deg) translateX(41%)}.art .cover{transform:rotate(-6deg) translateX(-24%)}.first h1{font-size:clamp(32px,9vw,46px)}}
+@media(min-width:781px){.art .leaf{transform:rotate(9deg) translateX(39%)}.art .cover{transform:rotate(-7deg) translateX(-19%)}}
+</style>
+<meta name="description" content="105 домашних рецептов, 25 десертов без добавленного сахара и 4 недели ужинов на двоих. PDF на 128 страницах за 990 ₽."></head><body>
+<header class="wrap"><div class="logo">Кухня Татьяны</div><a class="cta" href="#order">Купить книгу</a></header>
+<div class="wrap"></div><main>
+<section class="wrap first"><div class="intro"><div class="label">Премиальная электронная книга · PDF</div><h1>Что сегодня на ужин? <i>А что к чаю?</i></h1></div>
+<div class="art"><img alt="Курица по-тоскански, страница 72" class="leaf" src="assets/69af2e15ca44bf.webp"><img alt="Обложка книги «Ужин и кое-что к чаю»" class="cover" src="assets/b0e6da620671cc.webp"></div><div class="text"><p>Курица по-тоскански на ужин, шоколадный крем с малиной к чаю. В одной книге — 105 домашних рецептов, в том числе 25 десертов без добавленного сахара. Меню ужинов и списки покупок готовы на четыре недели вперёд.</p><a class="cta" href="#order">Получить книгу за 990 ₽</a><small class="proof">PDF · 128 страниц · Скачивание PDF на странице заказа сразу после оплаты</small></div></section>
+<section class="sage"><div class="wrap"><h2>Что внутри издания</h2><p>Все 25 десертов уже входят в 105 рецептов.</p><div class="grid"><div class="fact"><span class="num">105</span>рецептов с фото, граммовками и КБЖУ</div><div class="fact"><span class="num">25</span>десертов без добавленного сахара</div><div class="fact"><span class="num">25</span>базовых продуктов с разбором пользы</div><div class="fact"><span class="num">10</span>завтраков на каждый день</div><div class="fact"><span class="num">20</span>ужинов на двоих</div><div class="fact"><span class="num">4</span>недели меню и 4 списка покупок</div><div class="fact"><span class="num">105</span>объяснений «Почему это работает»</div><div class="fact"><span class="num">0</span>обязательных редких добавок</div></div></div></section>
+<section class="wrap pair"><div><h2>Знакомо?</h2><p class="pain">Открываете холодильник. Продукты есть, а что из них собрать — непонятно.</p><p class="pain">К чаю хочется именно пирожное. Совет съесть яблоко уже слышали.</p><p class="pain">В рецепте обещают 15 минут, а потом выясняется, что нужно ещё час запекать.</p><p class="pain">В видео соус гладкий, а дома пошёл хлопьями. В какой момент убавить огонь?</p><p class="pain">Готовить себе отдельно не хочется, а семья от «ПП» отказывается.</p><p class="pain">Калории посчитаны. А почему после одного завтрака сыты до обеда, а после другого через час тянет перекусить?</p><p class="bridge">Начните с пяти ужинов на двоих. Список для магазина уже готов. К чаю выберите, что больше любите — хрустящую шоколадную глазурь или нежный крем с ягодами.</p></div><img loading="lazy" class="mainimg" src="assets/123c6d9d17c4b5.webp" alt="Курица по-тоскански в сливках"></section>
+<section class="sage"><div class="wrap"><h2>Как устроена книга</h2><div class="cards"><div class="card"><h3>Обычные продукты</h3><p>Курица, перец, творог, яблоки. В справочнике есть подсказки, что купить и какие блюда приготовить.</p></div><div class="card"><h3>«Почему это работает»</h3><p>Зачем в томатном супе белая фасоль? Она делает его гуще, а заодно добавляет белок и клетчатку. Так объясняем каждый рецепт.</p></div><div class="card"><h3>15–30 минут на кухне</h3><p>Столько займёт активная работа в подборке для будней. Если потом нужно ждать, пока остынет пирог, это видно сразу.</p></div><div class="card"><h3>К чаю — целая глава</h3><p>Клубничный чизкейк, брауни, домашние сырки в тёмном шоколаде. 25 десертов без добавленного сахара.</p></div><div class="card"><h3>Один ужин для всей семьи</h3><p>Сливки остаются в курице по-тоскански, сливочный сыр — в пасте с печёным перцем. Не придётся готовить себе отдельный ужин.</p></div></div><details class="toc"><summary>Посмотреть все 25 десертов</summary><div class="listing"><div><h3>Страницы 90–102</h3><div class="item"><em>01</em>Шоколадный крем с малиной</div><div class="item"><em>02</em>Клубничный чизкейк без выпечки</div><div class="item"><em>03</em>Невидимый яблочный пирог</div><div class="item"><em>04</em>Банановый брауни с арахисовой пастой</div><div class="item"><em>05</em>Кофейный десерт в стиле тирамису</div><div class="item"><em>06</em>Панна-котта из ряженки с вишней</div><div class="item"><em>07</em>Финики в шоколаде с солёным арахисом</div><div class="item"><em>08</em>Творожная «Зебра»</div><div class="item"><em>09</em>Морковные кексы с корицей</div><div class="item"><em>10</em>Кокосовые конфеты с миндалём</div><div class="item"><em>11</em>Ванильные сырки в тёмной глазури</div><div class="item"><em>12</em>Банановые панкейки с шоколадной крошкой</div><div class="item"><em>13</em>Шоколадное суфле-облако из ряженки</div></div><div><h3>Страницы 103–114</h3><div class="item"><em>14</em>Баскский творожный чизкейк без сахара</div><div class="item"><em>15</em>Творожно-вишнёвый рулет из лаваша</div><div class="item"><em>16</em>Лимонные вафли на твороге</div><div class="item"><em>17</em>Шоколадный брауни из чёрной фасоли</div><div class="item"><em>18</em>Клубничные йогуртовые кластеры в тёмном шоколаде</div><div class="item"><em>19</em>Вишнёвый трайфл «Чёрный лес»</div><div class="item"><em>20</em>Шоколадные трюфели из нута</div><div class="item"><em>21</em>Клубничный снег на густом йогурте</div><div class="item"><em>22</em>Ломаная йогуртовая плитка с ягодами</div><div class="item"><em>23</em>Финиковая «салями» с орехами</div><div class="item"><em>24</em>Мягкое овсяное печенье с бананом</div><div class="item"><em>25</em>Блинные роллы с клубникой и творогом</div></div></div></details></div></section>
+<section class="wrap"><div class="narrow"><h2>Загляните <i>внутрь</i></h2><p>С виду — шоколадный крем с малиной. Проведите ложкой — на поверхности останется волна. Как добиться такой густоты без сливок? Вот рецепт на две порции.</p></div>
+<div class="grid thumbs"><button class="thumb" type="button" aria-haspopup="dialog"><img loading="lazy" src="assets/fb27ae14d823e4.webp" alt="Страница 5. Справочник"><b>Справочник · с. 5</b></button><button class="thumb" type="button" aria-haspopup="dialog"><img loading="lazy" src="assets/7729eb43d7925c.webp" alt="Страница 115. Пять ужинов"><b>Пять ужинов · с. 115</b></button><button class="thumb" type="button" aria-haspopup="dialog"><img loading="lazy" src="assets/6d34c3600b843c.webp" alt="Страница 90. Шоколадный крем"><b>Шоколадный крем · с. 90</b></button><button class="thumb" type="button" aria-haspopup="dialog"><img loading="lazy" src="assets/c739882cba34dd.webp" alt="Страница 116. Покупки на двоих"><b>Покупки на двоих · с. 116</b></button></div><small>Нажмите на страницу, чтобы рассмотреть её крупнее.</small>
+<div class="recipe"><div class="tag">Д01　 /　 Страница 90　 /　 Без выпечки</div>
+<h2>Шоколадный крем <i>с малиной</i></h2>
+<div class="ice photo" role="img" aria-label="Густой шоколадный крем в двух стаканах с малиной и шоколадной стружкой"></div>
+<div class="meta">2 порции примерно по 175 г　 ·　 10 минут　 ·　 Погружной блендер</div>
+<p><b>Для крема</b> — 150 г мякоти спелого авокадо, 120 г густого греческого йогурта 2% без добавок, 15 г какао без сахара, щепотка соли и 20–30 г чистого эритрита в пудре по вкусу или смесь эритрита со стевией по инструкции на пачке.</p>
+<p><b>Для подачи</b> — 40 г свежей малины и 5 г тёмного шоколада от 70% какао без добавленного сахара. Понадобятся два стакана по 180–200 мл.</p>
+<ol><li><b>Проверь авокадо.</b> Вымой плод и разрежь. Мякоть должна легко разминаться вилкой. Попробуй кусочек. Если он твёрдый или горчит, возьми другой плод.</li>
+<li><b>Сделай крем.</b> Сложи мякоть и йогурт в узкий стакан блендера. Просей туда какао, добавь соль. Пробей до гладкости. Выключи блендер, собери крем со стенок лопаткой и пробей ещё раз.</li>
+<li><b>Попробуй.</b> Добавляй эритрит понемногу, каждый раз перемешивая. Когда во вкусе останется приятная горчинка тёмного шоколада, раздели крем поровну.</li>
+<li><b>Сделай волну.</b> Проведи по крему тыльной стороной ложки. Вымой и обсуши малину, выложи её с одного края. Овощечисткой сними с края плитки 5 г стружки и посыпь крем. Можно подавать сразу.</li></ol>
+<p class="extra"><b>Как понять, что готово.</b> Крем гладкий, бороздка от ложки не исчезает.</p><p class="extra"><b>Если что-то пошло не так.</b> Видны комочки какао? Собери массу со стенок и пробей ещё раз.</p><aside><h3>Почему это работает</h3>Видишь, как крем держит волну? За густоту отвечает авокадо. В нём есть ненасыщенные жиры, в йогурте — белок, а клетчатки из авокадо, какао и малины набирается около 9 г на порцию. Вместе они помогают дольше оставаться сытым и могут замедлить подъём сахара в крови после еды.</aside>
+<div class="meta">На порцию ≈ 199 ккал　 ·　 Б 8,3 г　 Ж 14,2 г　 У 7,1 г</div></div>
+<div class="center"><a class="cta" href="#order">Хочу все 105 рецептов</a></div></section>
+<section class="sage"><div class="wrap"><h2>Как пользоваться книгой</h2><div class="cards"><div class="card"><div class="num">01</div><h3>Выберите вечер</h3><p>Откройте готовое меню или найдите блюдо по фотографии. На странице 126 найдёте яблочный пирог из Reels.</p></div><div class="card"><div class="num">02</div><h3>Возьмите список в магазин</h3><p>Вычеркните то, что есть дома. В списке покупок — головка чеснока, в рецепте — три зубчика.</p></div><div class="card"><div class="num">03</div><h3>Коснитесь названия блюда</h3><p>Откроется нужная страница. Рядом с шагами — время, посуда и подсказка, что должно получиться.</p></div></div></div></section>
+
+<section class="buy" id="order"><div class="wrap"><div class="sheet"><div class="label">Кухня Татьяны · PDF</div><div class="row"><h2>Ужин и кое-что <i>к чаю</i></h2><div class="photo"></div></div>
+<ul><li>105 рецептов с фото, граммовками и КБЖУ на порцию</li><li>25 десертов без добавленного сахара в составе книги</li><li>Справочник 25 продуктов и пояснение к каждому блюду</li><li>4 недели ужинов на двоих и 4 списка покупок</li><li>Яблочный пирог из Reels и указатели по времени, технике и белку</li></ul>
+
+<div class="price"><div class="num">990 ₽</div><b>Один платёж, без подписки</b></div>
+<p>Скачивание PDF на странице заказа сразу после оплаты. Электронная почта нужна для чека.</p>
+
+<p id="wait105" role="status">Проверяем доступность книги…</p><form style="display:none" id="checkout" method="post" action="/api/checkout"><label for="email">Ваша электронная почта</label><input id="email" type="email" name="email" autocomplete="email" inputmode="email" spellcheck="false" autocapitalize="off" placeholder="name@example.ru" maxlength="254" required><button type="submit" class="cta">Оплатить 990 ₽</button><p role="status" id="pay-status" aria-live="polite"></p></form><small>Оплата через ЮKassa</small><nav class="legal" aria-label="Документы продавца"><a href="https://disk.yandex.ru/i/qHkpM2NH3zodpg" target="_blank" rel="noopener noreferrer">Публичная оферта</a><a href="https://tatiananutri.ru/privacy.pdf" target="_blank" rel="noopener noreferrer">Политика конфиденциальности</a><a href="https://disk.yandex.ru/i/lu508php44lXtw" target="_blank" rel="noopener noreferrer">Согласие на обработку данных</a></nav></div></div></section>
+<section class="wrap pair"><img loading="lazy" class="portrait" src="assets/f14931ee349fcd.webp" alt="Татьяна из роликов проекта"><div><h2>О «Кухне Татьяны»</h2><p>«Кухня Татьяны» соединяет домашнюю кулинарию и доказательную нутрициологию. Мы начинаем со вкуса. Например, оставляем сливки в соусе к горбуше и объясняем, когда убавить огонь, чтобы он получился бархатистым.</p><p>Затем разбираем порцию. Откуда в ней белок и клетчатка? Что помогает дольше оставаться сытым? Рядом с КБЖУ — короткий ответ, который пригодится и завтра, когда вы будете готовить уже без книги.</p></div></section>
+<section class="sage"><div class="wrap narrow"><h2>Частые вопросы</h2><details><summary>Удобно ли читать с телефона?</summary><p>Да. Сохраните PDF в «Файлы», откройте оглавление и коснитесь названия блюда. Можно готовить с телефона, листать книгу на планшете или распечатать любимые страницы.</p></details><details><summary>Что успею приготовить за полчаса?</summary><p>Например, горбушу со шпинатом в сливочном соусе. В каждой карточке видно, сколько минут вы заняты сами и через сколько можно звать всех к столу.</p></details><details><summary>Придётся искать особые продукты и технику?</summary><p>Всё основное найдёте в обычном супермаркете. Для большинства блюд достаточно плиты или духовки. Где нужен блендер или вафельница, вы увидите до начала готовки.</p></details><details><summary>Можно готовить для всей семьи, в том числе детям?</summary><p>Да. Это знакомая домашняя еда — паста с печёным перцем, рыба в сливках, творожная «Зебра». Для детей выбирайте блюда по возрасту, учитывайте аллергию и размер кусочков. Кофейные десерты оставьте взрослым.</p></details><details><summary>Все рецепты без сахара?</summary><p>В основных главах — обычная домашняя еда без лишнего сахара. Для сладкого есть отдельная глава из 25 десертов без добавленного сахара. Сладость дают фрукты, финики или подсластитель. В молоке и фруктах остаются природные сахара.</p></details><details><summary>А если мы готовим без глютена?</summary><p>В книге десятки блюд без пшеничной муки. Например, курица по-тоскански, рыба в пергаменте, овощи, салаты, супы и часть десертов. При целиакии проверяйте также другие злаки, состав соусов и следы глютена на упаковке.</p></details><details><summary>Как скачать книгу после оплаты?</summary><p>Скачивание PDF на странице заказа сразу после оплаты. Вернитесь из ЮKassa в магазин и нажмите «Скачать PDF». Если кнопка не появилась, обновите страницу. Напишите на <a href="mailto:safo.89@mail.ru">safo.89@mail.ru</a> и укажите дату оплаты и почту заказа. Поможем получить книгу. Платить второй раз не нужно.</p></details><div class="center" style="margin-top:24px"><a class="cta" href="#order">Получить книгу за 990 ₽</a></div></div></section>
+</main><footer class="wrap"><div class="row"><div class="logo">Кухня Татьяны</div><a class="support" href="mailto:safo.89@mail.ru">safo.89@mail.ru</a></div>
+<div class="who"><p>ИП Скрынникова Татьяна Владимировна</p>
+      <p>ИНН 072197944450 <span aria-hidden="true">·</span> ОГРНИП 316237500066465</p></div><nav class="legal" aria-label="Документы продавца"><a href="https://disk.yandex.ru/i/qHkpM2NH3zodpg" target="_blank" rel="noopener noreferrer">Публичная оферта</a><a href="https://tatiananutri.ru/privacy.pdf" target="_blank" rel="noopener noreferrer">Политика конфиденциальности</a><a href="https://disk.yandex.ru/i/lu508php44lXtw" target="_blank" rel="noopener noreferrer">Согласие на обработку данных</a></nav>
+</footer>
+<dialog aria-labelledby="sample-title"><div><b id="sample-title"></b><button type="button" class="cta">Закрыть</button></div><img alt=""></dialog><script>(()=>{
+ const $=s=>document.querySelector(s);
+ const v=new URLSearchParams(location.search).get('v');
+ const headlines=[
+  ['Что сегодня на ужин?', 'А что к чаю?'],
+  ['Брауни, чизкейк и ещё 23 десерта.', 'Без добавленного сахара.'],
+  ['Пять вечеров, один список покупок.', 'И кое-что к чаю.']
+ ];
+ const variant=v==='2'?2:v==='3'?3:1;
+ const [first,second]=headlines[variant-1];
+ const italic=document.createElement('i');italic.textContent=second;
+ $('h1').replaceChildren(first+' ',italic);
+ const dlg=$('dialog');
+ document.querySelectorAll('.thumb').forEach(button=>button.onclick=()=>{
+  $('#sample-title').textContent=button.querySelector('b').textContent;
+  const pic=button.querySelector('img');
+  $('dialog img').src=pic.src;$('dialog img').alt=pic.alt;
+  dlg.showModal();dlg.scrollTop=0;
+ });
+ $('dialog button').onclick=()=>dlg.close();
+ dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+ // ЮKassa. Здесь задайте URL серверного обработчика. Взят адрес из прежнего checkout.js.
+ // GET ?action=book_ready&product=tatiana_105 должен вернуть
+ // {"ready":true,"product":"tatiana_105","amount":"990.00","currency":"RUB"} после подключения новой книги.
+ // POST ?action=book_create получает email, product, order_id, created_at, variant.
+ // Сервер определяет цену по product, повторно использует order_id при повторах, создаёт платёж
+ // и возвращает {url, order, payment}. Доставка PDF только по подтверждённому сервером платежу.
+ // Секреты магазина должны оставаться на сервере.
+ const endpoint='https://functions.yandexcloud.net/d4eu3tci8ksjktueaoni';
+ const product='tatiana_105', form=$('#checkout'), pay=$('#checkout button'), msg=$('#pay-status');
+ async function request(action,data){
+  const u=new URL(endpoint,location.origin);u.searchParams.set('action',action);u.searchParams.set('product',product);
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
+  try{
+   const r=await fetch(u,{method:data?'POST':'GET',credentials:'omit',cache:'no-store',signal:controller.signal,
+    ...(data?{headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}:{})});
+   if(!r.ok)throw Error();return await r.json();
+  }finally{clearTimeout(timer)}
+ }
+ const token=location.hash.match(/^#order=([a-f0-9]{64})$/)?.[1];
+ if(token){
+  document.title='Ваш заказ · Кухня Татьяны';
+  const box=document.createElement('main');
+  box.style.cssText='max-width:620px;margin:9vh auto;padding:24px;line-height:1.55';
+  box.innerHTML='<h2>Ужин и кое-что к чаю</h2><p>105 рецептов · PDF</p><p role="status"></p><a id="pdf105" hidden rel="noreferrer" style="display:none;background:#29533c;color:white;border-radius:28px;padding:14px 24px">Скачать PDF</a><p><button type="button" style="font:inherit;cursor:pointer;padding:12px">Проверить оплату</button></p><p>Если деньги списались, повторно платить не нужно. <a href="mailto:safo.89@mail.ru">Написать в поддержку</a></p>';
+  document.body.replaceChildren(box);
+  const state=box.querySelector('[role=status]'),retry=box.querySelector('button'),link=box.querySelector('#pdf105');
+  let timer;
+  async function check(n=0){
+   clearTimeout(timer);retry.disabled=true;link.style.display='none';
+   state.textContent='Проверяем оплату…';
+   try{
+    const r=await request('book_check',{product,order:token});
+    if(r.status==='succeeded'){
+     const url=new URL(r.download);
+     if(url.protocol!=='https:'||url.hostname!=='storage.yandexcloud.net'||!url.pathname.endsWith('/books/Tatiana_105.pdf'))throw Error();
+     link.href=url.href;link.hidden=false;link.style.display='inline-block';
+     state.textContent='Оплата подтверждена. Ссылка действует 15 минут. Сохраните эту страницу, чтобы скачать книгу снова.';
+     retry.textContent='Обновить ссылку';
+     try{sessionStorage.removeItem('pending105')}catch{}
+    }else if(r.status==='canceled'){
+     state.textContent='Платёж отменён.';
+     const back=document.createElement('a');back.href='/';back.textContent='Вернуться к книге';state.append(' ',back);
+    }else{
+     state.textContent='Ждём подтверждения от ЮKassa. Если вы уже оплатили, проверьте статус через минуту.';
+     if(n<10)timer=setTimeout(()=>check(n+1),4000);
+    }
+   }catch{state.textContent='Не удалось подтвердить оплату. Повторите проверку через минуту.'}
+   finally{retry.disabled=false}
+  }
+  retry.onclick=()=>check();check();return;
+ }
+ const wait105=$('#wait105');
+ async function availability(){
+  try{
+   const i=await request('book_ready');
+   if(i.ready!==true||i.product!==product||i.amount!=='990.00'||i.currency!=='RUB')throw Error();
+   wait105.hidden=true;form.style.removeProperty('display');
+  }catch{
+   wait105.innerHTML='Продажи книги на 105 рецептов пока не открыты. <a href="edition100.html">Перейти к предыдущему изданию на 100 рецептов за 480 ₽</a>.';
+  }
+ }
+ availability();
+ let attempt;
+ form.onsubmit=async e=>{
+  e.preventDefault();if(pay.disabled||!form.reportValidity())return;
+  const email=form.elements.email.value.trim(),now=Math.floor(Date.now()/1000);
+  pay.disabled=true;pay.textContent='Переходим к оплате…';msg.textContent='';
+  try{
+   const info=await request('book_ready');
+   if(info.ready!==true||info.product!==product||info.amount!=='990.00'||info.currency!=='RUB')throw Error();
+   if(!attempt||attempt.email!==email||now-attempt.created_at>840)
+    attempt={email,product,order_id:crypto.randomUUID(),created_at:now,variant};
+   const result=await request('book_create',attempt);
+   const target=new URL(result.url);
+   if(target.protocol!=='https:'||target.username||target.password||!(target.hostname==='yookassa.ru'||target.hostname.endsWith('.yookassa.ru')||target.hostname==='yoomoney.ru'||target.hostname.endsWith('.yoomoney.ru')))throw Error();
+   if(!/^[a-f0-9]{64}$/.test(result.order)||!result.payment)throw Error();
+   try{sessionStorage.setItem('pending105',result.order)}catch{}
+   location.assign(target.href);
+  }catch{
+   msg.textContent='Не удалось открыть оплату. Попробуйте позже или напишите на safo.89@mail.ru.';
+   pay.disabled=false;pay.textContent='Оплатить 990 ₽';
+  }
+ };
+ window.addEventListener('pageshow',()=>{
+  try{
+   const pending=sessionStorage.getItem('pending105');
+   if(/^[a-f0-9]{64}$/.test(pending)){
+    const a=document.createElement('a');a.textContent='Уже оплатили? Открыть страницу заказа';a.href='/#order='+pending;
+    a.onclick=e=>{e.preventDefault();location.hash='order='+pending;location.reload()};msg.replaceChildren(a);
+   }
+  }catch{}
+  pay.disabled=false;pay.textContent='Оплатить 990 ₽'});
+})();
+</script></body></html>
