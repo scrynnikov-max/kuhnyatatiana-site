@@ -137,7 +137,7 @@ el('s-heart').onclick=()=>{
  catch{say('Изменения действуют до закрытия страницы.')}
 };
 el('s-copy').onclick=async()=>{
- const url='https://kuhnyatatiana.ru/?utm_source=share&utm_medium=link&utm_campaign=desserts#dessert-'+n;
+ const url='https://kuhnyatatiana.ru/edition100.html?utm_source=share&utm_medium=link&utm_campaign=desserts#dessert-'+n;
  const title=dishes.get(n).title+' · Кухня Татьяны';
  if(navigator.share){try{await navigator.share({title,text:title,url});track('dessert_share');return}catch(e){if(e.name==='AbortError')return}}
  try{await navigator.clipboard.writeText(url);say('Ссылка на десерт скопирована.');track('dessert_share')}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /spasibo/
+Sitemap: https://kuhnyatatiana.ru/sitemap.xml

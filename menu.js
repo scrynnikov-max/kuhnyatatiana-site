@@ -53,7 +53,7 @@
     $('showlist').disabled = !selected.length;
     $('tip').textContent=week===0 && chosen[2] && chosen[3] ?
       'На среду и четверг нужно '+(100*portions)+' мл сливок. В курицу пойдёт '+(60*portions)+' мл, в нут — '+(40*portions)+' мл.' :
-      'В PDF у каждого блюда своё число порций. В списке уже учтено, на сколько человек ты готовишь.';
+      'В книге у каждого блюда своё число порций. В списке уже учтено, на сколько человек ты готовишь.';
     save();
   }
   tabs.forEach((b,i)=>b.onclick=()=>{ week=i;renderWeek();event('menu_week'); });
@@ -82,7 +82,7 @@
   $('reset').onclick=()=>{groups.flat().forEach(x=>done.delete(x.key));save();renderList();};
   $('copy').onclick=async()=>{
     const text=['Кухня Татьяны · '+$('listweek').textContent,...meals().map(d=>d.name+' · стр. '+d.page),
-      ...groups.flatMap((g,i)=>g.length?['\n'+sections[i],...g.map(x=>(done.has(x.key)?'✓ ':'□ ')+x.label)]:[]),'',$('weights').textContent,'https://kuhnyatatiana.ru/#contents'].join('\n');
+      ...groups.flatMap((g,i)=>g.length?['\n'+sections[i],...g.map(x=>(done.has(x.key)?'✓ ':'□ ')+x.label)]:[]),'',$('weights').textContent,'https://kuhnyatatiana.ru/edition100.html#contents'].join('\n');
     try{await navigator.clipboard.writeText(text);$('copy').textContent='Скопировано';event('copy_list');}
     catch {const a=$('copytext');a.value=text;a.hidden=false;a.focus();a.select();a.scrollIntoView({block:'nearest'});$('copy').textContent='Выделить текст';}
   };

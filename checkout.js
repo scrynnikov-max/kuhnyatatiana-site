@@ -21,7 +21,7 @@ function bookPaymentUrl(value, allowedHosts) {
   try {
     const url = new URL(value);
     return url.protocol === 'https:' && !url.username && !url.password &&
-      allowedHosts.includes(url.host) ? url.href : null;
+      allowedHosts.some(h=>url.hostname===h||url.hostname.endsWith('.'+h)) ? url.href : null;
   } catch {
     return null;
   }
@@ -44,12 +44,12 @@ function initBookPurchase(form) {
 
   form.addEventListener('submit', async event => {
     event.preventDefault();
-    if (submit.disabled) return;
+    if (submit.disabled || !form.reportValidity() || !form.elements.pd_consent.checked) return;
     window.ktFunnel?.interaction?.('checkout_submit');
     const email = form.elements.email.value.trim();
     const now = Math.floor(Date.now() / 1000);
     if (!attempt || attempt.email !== email || now - attempt.created_at > 14 * 60) {
-      attempt = { email, created_at: now, order_id: crypto.randomUUID() };
+      attempt = { email, pd_consent:true, consent_version:'2026-12-31.1', created_at: now, order_id: crypto.randomUUID() };
     }
     submit.disabled = true;
     error.hidden = true;
@@ -110,7 +110,7 @@ function initBookDelivery(results) {
   }
 
   if (!order) {
-    status.textContent = 'Открой эту страницу по ссылке, на которую вернула ЮKassa после платежа.';
+    status.textContent = 'Открой эту страницу по ссылке, на которую вернула ЮКасса после платежа.';
     return;
   }
 
@@ -134,7 +134,7 @@ function initBookDelivery(results) {
         download.href = url;
         download.hidden = false;
       } else if (ok && payload.status === 'pending') {
-        status.textContent = 'ЮKassa ещё обрабатывает платёж.';
+        status.textContent = 'ЮКасса ещё обрабатывает платёж.';
         if (attempt < delays.length) {
           timer = setTimeout(() => check(attempt + 1), delays[attempt]);
         } else {
